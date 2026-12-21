@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  font-family: 'Raleway', system-ui, sans-serif;
+  color: #1F2328;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+a { color: #1F2328; }
+a:hover { color: #0F766E; }
+
+/* Yellow highlight for facts still to be filled in, e.g. [N] or [1.2s] */
+.ph {
+  background: #FFF1CC;
+  color: #5C3A00;
+  border-bottom: 1.5px dashed #B45309;
+  padding: 0 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: .9em;
+  font-weight: 500;
+}
+
+details summary { cursor: pointer; list-style: none; }
+details summary::-webkit-details-marker { display: none; }
+details[open] .plus { transform: rotate(45deg); }
+
+button:disabled { opacity: .7; cursor: wait !important; }
+
+:focus-visible { outline: 2px solid #0F766E; outline-offset: 2px; }
