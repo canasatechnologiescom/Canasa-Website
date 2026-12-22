@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LaptopMockup from '@/components/LaptopMockup';
 import EnquiryForm from '@/components/QuoteForm';
 
 /* eslint-disable @next/next/no-img-element */
@@ -14,27 +15,27 @@ export default function HomeContent() {
           <p style={{ margin: "24px 0 0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[4.9]</span>{" on Clutch from "}<span className="ph">[N]</span>{" reviews · "}<span className="ph">[N]</span>{" projects delivered since 2023"}</p>
         </div>
         <aside aria-label="Latest project" style={{ flex: "1 1 400px", minWidth: "0", background: "#F3F8F7", border: "1px solid #D5DEDC" }}>
-          <div style={{ aspectRatio: "4 / 3", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center", borderBottom: "1px solid #D5DEDC" }}>
-            <img src="/images/via-indigos.jpg" alt="VIA INDIGOS home page: contract manufacturing for US buyers, with Send your RFQ and Book a call buttons" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
+          <div style={{ borderBottom: "1px solid #D5DEDC" }}>
+            <LaptopMockup src="/images/green-genie-calculator.png" alt="Green Genie energy savings calculator for Wankel Energy Systems: steam and fuel inputs on the left, estimated energy, savings, CO2 and trees on the right" eager />
           </div>
           <div style={{ padding: "24px" }}>
             <p style={{ margin: "0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em", color: "#5F646B" }}>Latest launch</p>
-            <p style={{ margin: "6px 0 16px", fontSize: "20px", fontWeight: "600" }}>VIA INDIGOS, contract manufacturing for US buyers</p>
+            <p style={{ margin: "6px 0 16px", fontSize: "20px", fontWeight: "600" }}>Green Genie, an energy savings calculator for Wankel Energy Systems</p>
             <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px", borderTop: "1px solid #D5DEDC", paddingTop: "16px" }}>
               <div>
-                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Rebuilt in</dt>
-                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}>5–6 weeks</dd>
+                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Plant inputs</dt>
+                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}>10</dd>
               </div>
               <div>
-                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Enquiries</dt>
-                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}><span className="ph">[+X%]</span></dd>
+                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Live results</dt>
+                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}>kWh, ₹, CO₂</dd>
               </div>
               <div>
-                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Load time</dt>
-                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}><span className="ph">[1.2s]</span></dd>
+                <dt style={{ fontSize: "13px", color: "#5F646B" }}>Built with</dt>
+                <dd style={{ margin: "4px 0 0", fontWeight: "600" }}>Next.js</dd>
               </div>
             </dl>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "20px", marginTop: "20px" }}><Link href="/work/via-indigos" style={{ fontWeight: "500" }}>Read the case study</Link><a href="https://www.viaindigos.com" style={{ fontWeight: "500" }}>Visit viaindigos.com</a></span>
+            <span style={{ display: "flex", flexWrap: "wrap", gap: "20px", marginTop: "20px" }}><Link href="/work/wankel-green-genie" style={{ fontWeight: "500" }}>Read the case study</Link><a href="https://wankel.in/" style={{ fontWeight: "500" }}>Visit wankel.in</a></span>
           </div>
         </aside>
       </section>
@@ -49,14 +50,13 @@ export default function HomeContent() {
           <p style={{ margin: "0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>{"Reviewed on "}<a href="#" style={{ color: "#1F2328" }}>Clutch</a>{" · "}<a href="#" style={{ color: "#1F2328" }}>GoodFirms</a>{" · "}<a href="#" style={{ color: "#1F2328" }}>DesignRush</a></p>
           <p style={{ margin: "0", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Clients we've built for</p>
           <ul style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", gap: "16px 44px", fontSize: "20px", fontWeight: "600", color: "#3B3F45", letterSpacing: "-0.01em" }}>
+            <li>Wankel Energy Systems</li>
             <li>VIA INDIGOS</li>
             <li>Kulphis</li>
-            <li>MediGuide Worldwide</li>
-            <li>Dalmia Technologies</li>
-            <li>Gaira Chemicals</li>
-            <li>Wankel Energy Systems</li>
-            <li>Bio Phase Nutrition</li>
             <li>Zona</li>
+            <li>Dalmia Technologies</li>
+            <li>MediGuide Worldwide</li>
+            <li>Gaira Chemicals</li>
             <li>Wrapped Theory</li>
             <li>Master Stroke</li>
           </ul>
@@ -104,120 +104,63 @@ export default function HomeContent() {
         </div>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", gap: "48px 32px" }}>
           <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>viaindigos.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/via-indigos.jpg" alt="VIA INDIGOS home page: contract manufacturing for US buyers, with Send your RFQ and Book a call buttons" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
-            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Manufacturing · Website + RFQ system · WordPress</p>
-            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>VIA INDIGOS</h3>
-            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>A quote desk for US buyers sourcing machined, cast and molded parts, with drawing upload and process pages.</p>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><Link href="/work/via-indigos">Case study</Link><a href="https://www.viaindigos.com">Visit site</a></span>
-          </article>
-          <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>wankel.in · Green Genie</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/green-genie-calculator.png" alt="Green Genie energy savings calculator built for Wankel Energy Systems" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top left", display: "block" }} />
-              </div>
-            </div>
+            <LaptopMockup src="/images/green-genie-calculator.png" alt="Green Genie energy savings calculator built for Wankel Energy Systems" eager />
             <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Industrial energy · Calculator tool · Next.js (JavaScript)</p>
             <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Wankel Energy Systems</h3>
             <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Green Genie, a calculator that turns 10 plant inputs into estimated energy recovered, savings and CO₂ avoided from a factory's wasted steam.</p>
             <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><Link href="/work/wankel-green-genie">Case study</Link><a href="https://wankel.in/">Visit site</a></span>
           </article>
           <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>kulphis.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/kulphis.jpg" alt="Kulphis home page: cookie and cream kulfi hero with a flavour menu strip" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
+            <LaptopMockup src="/images/via-indigos.jpg" alt="VIA INDIGOS home page: contract manufacturing for US buyers, with Send your RFQ and Book a call buttons" eager />
+            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Manufacturing · Website + RFQ system · WordPress</p>
+            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>VIA INDIGOS</h3>
+            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>A quote desk for US buyers sourcing machined, cast and molded parts, with drawing upload and process pages.</p>
+            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><Link href="/work/via-indigos">Case study</Link><a href="https://www.viaindigos.com">Visit site</a></span>
+          </article>
+          <article style={{ display: "flex", flexDirection: "column" }}>
+            <LaptopMockup src="/images/kulphis.jpg" alt="Kulphis home page: cookie and cream kulfi hero with a flavour menu strip" eager />
             <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Food & beverage · Ordering site · WordPress</p>
             <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Kulphis</h3>
             <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Flavour menu, pickup ordering and party and catering enquiries for a frozen dessert shop in Redmond, Washington.</p>
             <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.kulphis.com">Visit site</a></span>
           </article>
           <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>mediguideworldwide.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/mediguide-worldwide.jpg" alt="MediGuide Worldwide home page: Get a personalized treatment plan before you travel" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
-            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Healthcare · Patient enquiry site · WordPress</p>
-            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>MediGuide Worldwide</h3>
-            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Treatment plan requests, hospital and specialty listings and case submission for international patients.</p>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.mediguideworldwide.com">Visit site</a></span>
-          </article>
-          <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>dalmiatechnologies.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/dalmia-technologies.jpg" alt="Dalmia Technologies home page: Innovate, design, deliver headline over the factory building" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
-            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Electronics manufacturing · Corporate site · Wix</p>
-            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Dalmia Technologies</h3>
-            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Capabilities, manufacturing ecosystem and quote requests for an OEM/ODM electronics manufacturer.</p>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.dalmiatechnologies.com">Visit site</a></span>
-          </article>
-          <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>gairachemicals.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/gaira-chemicals.jpg" alt="Gaira Chemicals home page: laboratory chemicals banner with quality badges" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
-            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Chemicals · B2B catalogue · WordPress + WooCommerce</p>
-            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Gaira Chemicals</h3>
-            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>A categorised product catalogue with certifications, PDF downloads and bulk quote requests for lab and industrial chemicals.</p>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.gairachemicals.com">Visit site</a></span>
-          </article>
-          <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>biophasenutrition.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/bio-phase-nutrition.jpg" alt="Bio Phase Nutrition home page: Fuel the grind hero with a full dose label" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
-            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Sports nutrition · eCommerce · WordPress + WooCommerce</p>
-            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Bio Phase Nutrition</h3>
-            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>An online store with goal-based shopping, full dose disclosure on every product, order tracking and cart.</p>
-            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.biophasenutrition.com">Visit site</a></span>
-          </article>
-          <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>zonabath.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/zona.png" alt="Zona home page: Get inspired and redesign your space, with product categories and product ranges either side" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
+            <LaptopMockup src="/images/zona.png" alt="Zona home page: Get inspired and redesign your space, with product categories and product ranges either side" />
             <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Home & bath products · eCommerce · WordPress + WooCommerce</p>
             <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Zona Bath Accessories</h3>
             <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>An online store for a bath accessories brand, browsable by product type and by product range, with search and cart.</p>
             <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.zonabath.com">Visit site</a></span>
           </article>
           <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>wrappedtheory.ae</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/wrapped-theory.png" alt="Wrapped Theory home page: Hampers built around your list, over a gift hamper photo" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
+            <LaptopMockup src="/images/dalmia-technologies.jpg" alt="Dalmia Technologies home page: Innovate, design, deliver headline over the factory building" />
+            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Electronics manufacturing · Corporate site · Wix</p>
+            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Dalmia Technologies</h3>
+            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Capabilities, manufacturing ecosystem and quote requests for an OEM/ODM electronics manufacturer.</p>
+            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.dalmiatechnologies.com">Visit site</a></span>
+          </article>
+          <article style={{ display: "flex", flexDirection: "column" }}>
+            <LaptopMockup src="/images/mediguide-worldwide.jpg" alt="MediGuide Worldwide home page: Get a personalized treatment plan before you travel" />
+            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Healthcare · Patient enquiry site · WordPress</p>
+            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>MediGuide Worldwide</h3>
+            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Treatment plan requests, hospital and specialty listings and case submission for international patients.</p>
+            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.mediguideworldwide.com">Visit site</a></span>
+          </article>
+          <article style={{ display: "flex", flexDirection: "column" }}>
+            <LaptopMockup src="/images/gaira-chemicals.jpg" alt="Gaira Chemicals home page: laboratory chemicals banner with quality badges" />
+            <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Chemicals · B2B catalogue · WordPress + WooCommerce</p>
+            <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Gaira Chemicals</h3>
+            <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>A categorised product catalogue with certifications, PDF downloads and bulk quote requests for lab and industrial chemicals.</p>
+            <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://www.gairachemicals.com">Visit site</a></span>
+          </article>
+          <article style={{ display: "flex", flexDirection: "column" }}>
+            <LaptopMockup src="/images/wrapped-theory.png" alt="Wrapped Theory home page: Hampers built around your list, over a gift hamper photo" />
             <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Gifting · Catalogue + order flow · WordPress</p>
             <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Wrapped Theory</h3>
             <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>A build-your-own hamper site for a Dubai gifting studio, with a product shelf, occasion ideas and WhatsApp ordering.</p>
             <span style={{ display: "flex", flexWrap: "wrap", gap: "16px", marginTop: "auto", fontSize: "15px", fontWeight: "500" }}><a href="https://wrappedtheory.ae">Visit site</a></span>
           </article>
           <article style={{ display: "flex", flexDirection: "column" }}>
-            <div style={{ border: "1px solid #D5DEDC", background: "#FFFFFF" }}>
-              <div aria-hidden="true" style={{ display: "flex", alignItems: "center", gap: "6px", padding: "8px 12px", borderBottom: "1px solid #D5DEDC", background: "#F3F8F7" }}><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#C9D4D2" }}></span><span style={{ marginLeft: "8px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "12px", color: "#5F646B" }}>masterstrokeglobal.com</span></div>
-              <div style={{ aspectRatio: "16 / 10", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <img src="/images/master-stroke.png" alt="Master Stroke home page: Master the markets with precision and confidence" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-              </div>
-            </div>
+            <LaptopMockup src="/images/master-stroke.png" alt="Master Stroke home page: Master the markets with precision and confidence" />
             <p style={{ margin: "16px 0 4px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", color: "#5F646B" }}>Fintech · Trading platform site · WordPress</p>
             <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0", fontSize: "22px", lineHeight: "1.3", letterSpacing: "-0.02em", fontWeight: "700" }}>Master Stroke</h3>
             <p style={{ margin: "8px 0 12px", color: "#3B3F45", fontSize: "16px" }}>Account registration, market and product pages, a partner programme and support for an online trading platform.</p>

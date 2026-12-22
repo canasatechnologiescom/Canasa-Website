@@ -9,6 +9,7 @@ import '@fontsource/ibm-plex-mono/500.css';
 import './globals.css';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
+import WhatsAppFloat from '@/components/WhatsAppFloat';
 import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteHeader />
         {children}
         <SiteFooter />
+        <WhatsAppFloat />
       </body>
     </html>
   );

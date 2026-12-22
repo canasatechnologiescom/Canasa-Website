@@ -95,25 +95,30 @@ export default function About() {
   );
 }
 
-type Member = { first: string; last?: string; role: string; line: string; linkedin?: string };
+type Member = { first: string; last?: string; role: string; line: string; photo?: string; linkedin?: string };
 
-// Ordered by seniority. Add a LinkedIn URL to show the link; leave `last` empty to show a [Surname] placeholder.
+// Ordered by seniority. Photos live in public/team/ (square, 800×800). Add a LinkedIn URL to show the link; leave `last` empty to show a [Surname] placeholder.
 const LEADERSHIP: Member[] = [
-  { first: 'Kanav', last: 'Bansal', role: 'Founder & Lead Project Manager', line: 'Sets company direction, owns client relationships and signs off scope, timelines and delivery.' },
-  { first: 'Sumant', last: 'Bansal', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
-  { first: 'Naman', last: 'Chaudhary', role: 'Lead Technology Consultant', line: 'Leads technical architecture, chooses the stack and reviews every build before launch.' },
+  { first: 'Kanav', last: 'Bansal', photo: '/team/kanav-bansal.jpg', role: 'Founder & Lead Project Manager', line: 'Sets company direction, owns client relationships and signs off scope, timelines and delivery.' },
+  { first: 'Sumant', last: 'Bansal', photo: '/team/sumant-bansal.jpg', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
+  { first: 'Naman', last: 'Chaudhary', photo: '/team/naman-chaudhary.jpg', role: 'Lead Technology Consultant', line: 'Leads technical architecture, chooses the stack and reviews every build before launch.' },
 ];
 
 const DELIVERY: Member[] = [
-  { first: 'Preetika', role: 'Senior Technical Executive', line: 'Coordinates technical tasks across projects and handles post-launch support and maintenance.' },
-  { first: 'Yashika', role: 'Full-Stack Developer', line: 'Builds front ends and back ends: pages, APIs, databases and integrations.' },
-  { first: 'Yeshu', last: 'Sehgal', role: 'Technical Executive', line: 'Handles site updates, content changes, testing and day-to-day technical requests.' },
+  { first: 'Preetika', photo: '/team/preetika.jpg', role: 'Senior Technical Executive', line: 'Coordinates technical tasks across projects and handles post-launch support and maintenance.' },
+  { first: 'Yashika', photo: '/team/yashika.jpg', role: 'Full-Stack Developer', line: 'Builds front ends and back ends: pages, APIs, databases and integrations.' },
+  { first: 'Yeshu', last: 'Sehgal', photo: '/team/yeshu-sehgal.jpg', role: 'Technical Executive', line: 'Handles site updates, content changes, testing and day-to-day technical requests.' },
 ];
 
 function TeamCard({ member: m }: { member: Member }) {
   return (
     <article>
-      <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
+      {m.photo ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={m.photo} alt={`${m.first}${m.last ? ' ' + m.last : ''}, ${m.role}`} width={800} height={800} loading="lazy" style={{ display: "block", width: "100%", height: "auto", aspectRatio: "1 / 1", objectFit: "cover", background: "#E3EEEC" }} />
+      ) : (
+        <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
+      )}
       <h4 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>
         {m.first} {m.last ? m.last : <span className="ph">[Surname]</span>}
       </h4>

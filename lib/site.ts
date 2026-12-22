@@ -1,4 +1,5 @@
 export const EMAIL = 'info@canasatechnologies.com';
+export const WHATSAPP_NUMBER = '919654907678';
 export const WHATSAPP_URL =
   'https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project';
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.canasatechnologies.com';
