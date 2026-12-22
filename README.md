@@ -50,7 +50,7 @@ Then open http://localhost:3000.
 
 1. Turn on 2-step verification for the Google account.
 2. Create an App Password at https://myaccount.google.com/apppasswords.
-3. In `.env.local`: `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=465`, `SMTP_USER=you@gmail.com`, `SMTP_PASS=<app password>`, `ENQUIRY_TO=hello@canasatechnologies.com`.
+3. In `.env.local`: `SMTP_HOST=smtp.gmail.com`, `SMTP_PORT=465`, `SMTP_USER=you@gmail.com`, `SMTP_PASS=<app password>`, `ENQUIRY_TO=info@canasatechnologies.com`.
 
 Without SMTP settings, enquiries are still saved to MongoDB.
 

@@ -9,7 +9,8 @@ export default function SiteFooter() {
     <footer style={{ borderTop: '1px solid #D5DEDC' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto', padding: '56px 24px 32px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 32, fontSize: 15 }}>
         <div>
-          <p style={{ margin: '0 0 12px', fontSize: 20, fontWeight: 600 }}>canasa</p>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/canasa-logo.svg" alt="Canasa Technologies" width={119} height={32} style={{ display: 'block', height: 32, width: 'auto', marginBottom: 16 }} />
           <p style={{ margin: 0, color: '#3B3F45' }}>
             Web development for US and UK businesses.
             <br />

@@ -14,7 +14,7 @@ export default function Contact() {
           </div>
           <div style={{ padding: "18px 0", borderBottom: "1px solid #D5DEDC", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px" }}>
             <dt style={{ color: "#5F646B" }}>Email</dt>
-            <dd style={{ margin: "0", fontWeight: "600" }}><a href="mailto:hello@canasatechnologies.com">hello@canasatechnologies.com</a></dd>
+            <dd style={{ margin: "0", fontWeight: "600" }}><a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a></dd>
           </div>
           <div style={{ padding: "18px 0", borderBottom: "1px solid #D5DEDC", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px" }}>
             <dt style={{ color: "#5F646B" }}>Hours</dt>

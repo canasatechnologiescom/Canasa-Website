@@ -287,7 +287,7 @@ export default function HomeContent() {
       <section aria-labelledby="faq-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <div style={{ flex: "1 1 320px" }}>
           <h2 id="faq-h" style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0 0 16px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Questions people ask before hiring us</h2>
-          <p style={{ margin: "0", color: "#3B3F45" }}>{"Something else? "}<Link href="/contact">Book a call</Link>{" or email "}<a href="mailto:hello@canasatechnologies.com">hello@canasatechnologies.com</a>.</p>
+          <p style={{ margin: "0", color: "#3B3F45" }}>{"Something else? "}<Link href="/contact">Book a call</Link>{" or email "}<a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a>.</p>
         </div>
         <div style={{ flex: "2 1 600px", borderTop: "1.5px solid #1F2328" }}>
           <details open style={{ borderBottom: "1px solid #D5DEDC", padding: "22px 0" }}>
@@ -321,7 +321,7 @@ export default function HomeContent() {
           <div style={{ flex: "1 1 420px" }}>
             <h2 id="cta-h" style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0 0 20px", fontSize: "44px", lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }}>Tell us what you need. You'll have a written proposal within 2 working days.</h2>
             <p style={{ margin: "0 0 32px", color: "#A6A9AE" }}>Or skip the form:</p>
-            <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:hello@canasatechnologies.com" style={{ color: "#F3F6F6" }}>hello@canasatechnologies.com</a></p>
+            <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:info@canasatechnologies.com" style={{ color: "#F3F6F6" }}>info@canasatechnologies.com</a></p>
             <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project" style={{ color: "#F3F6F6" }}>Chat with us on WhatsApp</a></p>
             <p style={{ margin: "8px 0 0" }}><a href="#" style={{ color: "#F3F6F6" }}>Pick a time on our calendar</a></p>
           </div>

@@ -32,9 +32,9 @@ export default function SiteHeader() {
       )}
       <header style={{ borderBottom: '1px solid #D5DEDC', background: isHome ? '#FFFFFF' : '#F3F8F7' }}>
         <div style={{ maxWidth: 1200, margin: '0 auto', padding: '18px 24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 16 }}>
-          <Link href="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'baseline', gap: 8 }}>
-            <span style={{ fontSize: 24, fontWeight: 600, letterSpacing: '-0.02em' }}>canasa</span>
-            <span style={{ fontFamily: "'IBM Plex Mono', monospace", fontSize: 12, color: '#5F646B', textTransform: 'uppercase', letterSpacing: '0.08em' }}>technologies</span>
+          <Link href="/" aria-label="Canasa Technologies home" style={{ display: 'flex', alignItems: 'center' }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/canasa-logo.svg" alt="Canasa Technologies" width={134} height={36} style={{ display: 'block', height: 36, width: 'auto' }} />
           </Link>
           <nav aria-label="Main" style={{ display: 'flex', flexWrap: 'wrap', gap: 28, fontSize: 15, fontWeight: 500 }}>
             {NAV.map((item) => {

@@ -28,50 +28,21 @@ export default function About() {
           </div>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#5F646B" }}>Team</dt>
-            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}>5 people</dd>
+            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}>6 people</dd>
           </div>
         </dl>
       </section>
       <section aria-labelledby="team-h" style={{ background: "#F3F8F7", borderTop: "1px solid #D5DEDC", borderBottom: "1px solid #D5DEDC" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
           <h2 id="team-h" style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "0 0 12px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>The people you'll work with</h2>
-          <p style={{ margin: "0 0 40px", color: "#3B3F45", maxWidth: "620px" }}>Real names, real faces. Each profile links to LinkedIn so you can check who we are.</p>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "32px" }}>
-            <article>
-              <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
-              <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>{"Naman "}<span className="ph">[Surname]</span></h3>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[Role]</span></p>
-              <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}><span className="ph">[One line: what they handle on a project]</span></p>
-              <a href="#" style={{ fontSize: "15px" }}>LinkedIn</a>
-            </article>
-            <article>
-              <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
-              <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>{"Kanav "}<span className="ph">[Surname]</span></h3>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[Role]</span></p>
-              <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}><span className="ph">[One line: what they handle on a project]</span></p>
-              <a href="#" style={{ fontSize: "15px" }}>LinkedIn</a>
-            </article>
-            <article>
-              <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
-              <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>{"Preetika "}<span className="ph">[Surname]</span></h3>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[Role]</span></p>
-              <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}><span className="ph">[One line: what they handle on a project]</span></p>
-              <a href="#" style={{ fontSize: "15px" }}>LinkedIn</a>
-            </article>
-            <article>
-              <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
-              <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>{"Yashika "}<span className="ph">[Surname]</span></h3>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[Role]</span></p>
-              <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}><span className="ph">[One line: what they handle on a project]</span></p>
-              <a href="#" style={{ fontSize: "15px" }}>LinkedIn</a>
-            </article>
-            <article>
-              <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
-              <h3 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>{"Sumant "}<span className="ph">[Surname]</span></h3>
-              <p style={{ margin: "0", fontSize: "15px", color: "#5F646B" }}><span className="ph">[Role]</span></p>
-              <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}><span className="ph">[One line: what they handle on a project]</span></p>
-              <a href="#" style={{ fontSize: "15px" }}>LinkedIn</a>
-            </article>
+          <p style={{ margin: "0 0 40px", color: "#3B3F45", maxWidth: "620px" }}>Real names, real faces. The same people plan, build and look after your site.</p>
+          <h3 style={{ margin: "0 0 20px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", fontWeight: "500", textTransform: "uppercase", letterSpacing: "0.08em", color: "#0F766E" }}>Leadership</h3>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "32px", marginBottom: "64px" }}>
+            {LEADERSHIP.map((m) => <TeamCard key={m.first} member={m} />)}
+          </div>
+          <h3 style={{ margin: "0 0 20px", fontFamily: "'IBM Plex Mono', monospace", fontSize: "13px", fontWeight: "500", textTransform: "uppercase", letterSpacing: "0.08em", color: "#0F766E" }}>Delivery team</h3>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "32px" }}>
+            {DELIVERY.map((m) => <TeamCard key={m.first} member={m} />)}
           </div>
         </div>
       </section>
@@ -121,5 +92,34 @@ export default function About() {
         </div>
       </section>
     </main>
+  );
+}
+
+type Member = { first: string; last?: string; role: string; line: string; linkedin?: string };
+
+// Ordered by seniority. Add a LinkedIn URL to show the link; leave `last` empty to show a [Surname] placeholder.
+const LEADERSHIP: Member[] = [
+  { first: 'Kanav', last: 'Bansal', role: 'Founder & Lead Project Manager', line: 'Sets company direction, owns client relationships and signs off scope, timelines and delivery.' },
+  { first: 'Sumant', last: 'Bansal', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
+  { first: 'Naman', last: 'Chaudhary', role: 'Lead Technology Consultant', line: 'Leads technical architecture, chooses the stack and reviews every build before launch.' },
+];
+
+const DELIVERY: Member[] = [
+  { first: 'Preetika', role: 'Senior Technical Executive', line: 'Coordinates technical tasks across projects and handles post-launch support and maintenance.' },
+  { first: 'Yashika', role: 'Full-Stack Developer', line: 'Builds front ends and back ends: pages, APIs, databases and integrations.' },
+  { first: 'Yeshu', last: 'Sehgal', role: 'Technical Executive', line: 'Handles site updates, content changes, testing and day-to-day technical requests.' },
+];
+
+function TeamCard({ member: m }: { member: Member }) {
+  return (
+    <article>
+      <div style={{ aspectRatio: "1 / 1", background: "#E3EEEC", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
+      <h4 style={{ fontFamily: "'Archivo', 'Helvetica Neue', Arial, sans-serif", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>
+        {m.first} {m.last ? m.last : <span className="ph">[Surname]</span>}
+      </h4>
+      <p style={{ margin: "0", fontSize: "15px", color: "#0F766E", fontWeight: "600" }}>{m.role}</p>
+      <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#3B3F45" }}>{m.line}</p>
+      {m.linkedin ? <a href={m.linkedin} style={{ fontSize: "15px" }}>LinkedIn</a> : null}
+    </article>
   );
 }
