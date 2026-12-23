@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { WHATSAPP_URL } from '@/lib/site';
 
-const FIRST_DELAY = 4000; // ms after load before the bubble first appears
-const VISIBLE_FOR = 7000; // ms the bubble stays out
-const REPEAT_EVERY = 45000; // ms between appearances
-const MAX_SHOWS = 3; // per visit
+const FIRST_DELAY = 3000; // ms after load before the bubble first appears
+const VISIBLE_FOR = 6000; // ms the bubble stays out
+const REPEAT_EVERY = 12000; // ms hidden before it comes back
+const MAX_SHOWS = Number.POSITIVE_INFINITY; // keeps cycling until the visitor closes it
 const DISMISS_KEY = 'wa-bubble-dismissed';
 
 /** Floating WhatsApp button shown on every page, with a bubble that slides out now and then. */
