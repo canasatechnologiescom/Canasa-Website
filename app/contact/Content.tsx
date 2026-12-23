@@ -20,10 +20,6 @@ export default function Contact() {
             <dt style={{ color: "#4C5A5C" }}>Hours</dt>
             <dd style={{ margin: "0", fontWeight: "600", textAlign: "right" }}>Mon–Fri, 9am–5pm ET<br />and 9am–5pm UK</dd>
           </div>
-          <div style={{ padding: "18px 0", borderBottom: "1px solid #BCC7C4", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px" }}>
-            <dt style={{ color: "#4C5A5C" }}>Prefer to pick a time?</dt>
-            <dd style={{ margin: "0", fontWeight: "600" }}><a href="#">Open our calendar</a></dd>
-          </div>
         </dl>
       </div>
       <EnquiryForm />

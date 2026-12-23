@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import LiveSitePreview from '@/components/LiveSitePreview';
 
 /* eslint-disable @next/next/no-img-element */
 export default function About() {
@@ -7,7 +8,8 @@ export default function About() {
       <section aria-labelledby="h1" style={{ maxWidth: "1200px", margin: "0 auto", padding: "80px 24px 56px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
         <div style={{ flex: "3 1 560px", minWidth: "0" }}>
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(36px, 4.6vw, 56px)", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>A web team that's still answering after launch day.</h1>
-          <p style={{ margin: "28px 0 0", fontSize: "19px", color: "#2F3E40", maxWidth: "640px" }}>{"Canasa Technologies started in April 2023 and builds websites for small and mid-sized businesses in the US and UK. "}<span className="ph">[One or two honest sentences on why you started it, in the founder's voice. For example: what you saw going wrong for small businesses and their websites.]</span></p>
+          <p style={{ margin: "28px 0 0", fontSize: "19px", color: "#2F3E40", maxWidth: "640px" }}>{"Canasa Technologies started in April 2023 and builds websites for small and mid-sized businesses in the US and UK."}</p>
+          <p style={{ margin: "16px 0 0", fontSize: "19px", color: "#2F3E40", maxWidth: "640px" }}>{"We started it after seeing how many small businesses were stuck with outdated websites, poor user experiences, and options that were either too expensive or too complicated. We wanted to close that gap: professional, modern websites that any business can afford, so they can build a stronger online presence and grow."}</p>
         </div>
         <figure style={{ flex: "2 1 380px", margin: "0", minWidth: "0" }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -78,10 +80,8 @@ export default function About() {
             <p style={{ margin: "0 0 20px", color: "#2F3E40" }}>Kann Studios is our sister company for creative and media marketing. They handle branding, video, motion graphics and ad campaigns. Canasa builds the website; Kann Studios makes what goes on it and brings people to it. You can hire either one, or both with one point of contact.</p>
             <a href="https://kannstudios.in" style={{ fontWeight: "500" }}>Visit kannstudios.in</a>
           </div>
-          <div style={{ flex: "1 1 420px", minWidth: "0", border: "1px solid #BCC7C4" }}>
-            <div style={{ aspectRatio: "16 / 10" }}>
-              <img src="/images/kann-studios.webp" alt="Kann Studios home page: We transform ideas into brand growth" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
-            </div>
+          <div style={{ flex: "1 1 420px", minWidth: "0" }}>
+            <LiveSitePreview url="https://kannstudios.in/" title="Live preview of the Kann Studios website" />
           </div>
         </div>
       </section>
@@ -125,7 +125,7 @@ function TeamCard({ member: m }: { member: Member }) {
       )}
       <div style={{ minWidth: 0 }}>
         <h4 style={{ fontFamily: "var(--sans)", margin: "0 0 2px", fontSize: "18px", letterSpacing: "-0.01em", fontWeight: "700", fontStretch: "110%" }}>
-          {m.first} {m.last ? m.last : <span className="ph">[Surname]</span>}
+          {name}
         </h4>
         <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "14px", color: "#035063", fontWeight: "600" }}>{m.role}</p>
         <p style={{ margin: "8px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#4C5A5C" }}>{m.line}</p>

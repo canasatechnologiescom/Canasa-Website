@@ -198,7 +198,6 @@ export default function HomeContent() {
             <p style={{ margin: "0 0 32px", color: "#A9C3C7" }}>Or skip the form:</p>
             <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:info@canasatechnologies.com" style={{ color: "#F2F5F4" }}>info@canasatechnologies.com</a></p>
             <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project" style={{ color: "#F2F5F4" }}>Chat with us on WhatsApp</a></p>
-            <p style={{ margin: "8px 0 0" }}><a href="#" style={{ color: "#F2F5F4" }}>Pick a time on our calendar</a></p>
           </div>
           <EnquiryForm />
         </div>
