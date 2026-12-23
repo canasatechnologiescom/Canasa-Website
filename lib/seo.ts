@@ -142,8 +142,10 @@ export function caseStudySchema(o: { headline: string; path: string; description
     url: abs(o.path),
     mainEntityOfPage: abs(o.path),
     image: abs(o.image),
-    author: { '@id': ORG_ID },
+    author: { '@type': 'Person', name: 'Kanav Bansal', jobTitle: 'Founder & Lead Project Manager', url: abs('/about'), worksFor: { '@id': ORG_ID } },
     publisher: { '@id': ORG_ID },
+    datePublished: '2026-12-23',
+    dateModified: '2026-12-23',
     about: { '@type': 'Organization', name: o.client },
     articleSection: 'Case study',
   };

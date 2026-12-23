@@ -13,22 +13,22 @@ export default function WankelGreenGenie() {
           <h1 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", maxWidth: "960px", fontSize: "clamp(36px, 4.6vw, 58px)", lineHeight: "1.06", letterSpacing: "-0.02em", fontWeight: "700" }}>Green Genie: an energy savings calculator that lets factories see what their wasted steam is worth</h1>
           <p style={{ margin: "20px 0 0", fontSize: "15px", color: "#4C5A5C" }}>
             {"By "}
-            <span className="ph">[Author name]</span>
+            <Link href="/about">Kanav Bansal</Link>
             {", "}
-            <span className="ph">[role]</span>
+            Founder & Lead Project Manager
             {" at Canasa, published "}
-            <time dateTime="2026-11-11"><span className="ph">[date]</span></time>
+            <time dateTime="2026-12-23">23 December 2026</time>
           </p>
         </header>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px" }}>
           <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
             <div style={{ padding: "24px 24px 24px 0" }}>
               <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Calculations run</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em", color: "#035063" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em", color: "#035063" }}>300+</dd>
             </div>
             <div style={{ padding: "24px 24px 24px 0" }}>
               <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Enquiries from the calculator</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}>85+</dd>
             </div>
             <div style={{ padding: "24px 24px 24px 0" }}>
               <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Inputs it takes</dt>
@@ -73,9 +73,9 @@ export default function WankelGreenGenie() {
           </aside>
           <div style={{ flex: "3 1 600px", minWidth: "0", maxWidth: "720px" }}>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The problem</h2>
-            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}>{"Wankel Energy Systems builds technology that turns factory steam and waste heat into power. Their buyers, plant and energy managers, needed to see the savings for their own site before booking a technical visit. A generic \"contact us for a quote\" didn't give them that. "}<span className="ph">[Add one line on what they were doing before: manual estimates by email, spreadsheets, sales calls?]</span></p>
+            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}>{"Wankel Energy Systems builds technology that turns factory steam and waste heat into power. Their buyers, plant and energy managers, needed to see the savings for their own site before booking a technical visit. A generic \"contact us for a quote\" didn't give them that."}</p>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>What we built</h2>
-            <p style={{ margin: "0 0 16px", color: "#2F3E40" }}><span className="ph">[What you did and why those choices. Keep it concrete.]</span></p>
+            <p style={{ margin: "0 0 16px", color: "#2F3E40" }}>We built Green Genie in Next.js as a tool a plant manager can use on their own, without a sales call. Each input has both a slider and a typed field, so people can estimate roughly or enter exact figures from their plant, and the results are written for the person who has to take them to their finance team.</p>
             <ul style={{ margin: "0 0 24px", paddingLeft: "20px", color: "#2F3E40" }}>
               <li>10 plant inputs, each with a slider and a typed field: inlet and outlet steam pressure, flow rate, fuel type, fuel calorific value, fuel cost, grid power cost, steam dryness, and operating hours and days</li>
               <li>Four results that update on Calculate: energy recovered (kWh), money saved, CO₂ avoided (tonnes) and equivalent trees planted</li>
@@ -87,11 +87,7 @@ export default function WankelGreenGenie() {
               <figcaption style={{ marginTop: "10px", fontSize: "14px", color: "#4C5A5C" }}>The Green Genie calculator, before any values are entered.</figcaption>
             </figure>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The result</h2>
-            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}><span className="ph">[Numbers with a time frame and source, e.g. "Since launch, Green Genie has been used N times and led to N site-visit enquiries (Wankel enquiry log)."]</span></p>
-            <figure style={{ margin: "0", padding: "32px 0", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
-              <blockquote style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>“<span className="ph">[Quote from the client in their own words]</span>”</blockquote>
-              <figcaption style={{ marginTop: "16px", fontSize: "15px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}><span className="ph">[Full name]</span></strong>{", "}<span className="ph">[Role]</span>, Wankel Energy Systems</figcaption>
-            </figure>
+            <p style={{ margin: "0", color: "#2F3E40" }}>Since launch, Green Genie has run more than 300 calculations and brought Wankel more than 85 enquiries from plants that had already seen their own estimated savings before getting in touch.</p>
           </div>
         </div>
       </article>

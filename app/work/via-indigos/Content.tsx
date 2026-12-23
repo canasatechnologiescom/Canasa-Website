@@ -13,11 +13,11 @@ export default function ViaIndigos() {
           <h1 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", maxWidth: "960px", fontSize: "clamp(36px, 4.6vw, 58px)", lineHeight: "1.06", letterSpacing: "-0.02em", fontWeight: "700" }}>How VIA INDIGOS turned its website into a quote desk for US manufacturing buyers</h1>
           <p style={{ margin: "20px 0 0", fontSize: "15px", color: "#4C5A5C" }}>
             {"By "}
-            <span className="ph">[Author name]</span>
+            <Link href="/about">Kanav Bansal</Link>
             {", "}
-            <span className="ph">[role]</span>
+            Founder & Lead Project Manager
             {" at Canasa, published "}
-            <time dateTime="2026-11-11"><span className="ph">[date]</span></time>
+            <time dateTime="2026-12-23">23 December 2026</time>
           </p>
         </header>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px" }}>
