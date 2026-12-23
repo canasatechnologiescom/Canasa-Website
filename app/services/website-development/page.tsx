@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta('/services/website-development', "Web
 export default function Page() {
   return (
     <>
-      <JsonLd data={[serviceSchema({ name: 'Website development', serviceType: 'Website development', path: '/services/website-development', description: 'Business websites up to 8 pages, mobile-first, with on-page SEO, analytics, lead forms and CRM hookup, delivered in 2 to 4 weeks against a fixed scope.', audience: 'Small and mid-sized businesses' }), faqSchema(FAQS.webdev), breadcrumbSchema([{ name: 'Services', path: '/services/website-development' }, { name: 'Website development', path: '/services/website-development' }])]} />
+      <JsonLd data={[serviceSchema({ name: 'Website development', serviceType: 'Website development', path: '/services/website-development', description: 'Business websites up to 8 pages, mobile-first, with on-page SEO, analytics, lead forms and CRM hookup, delivered in 2 to 4 weeks against a fixed scope.', audience: 'Small and mid-sized businesses' }), faqSchema(FAQS.webdev), breadcrumbSchema([{ name: 'Services', path: '/services' }, { name: 'Website development', path: '/services/website-development' }])]} />
       <Content />
     </>
   );

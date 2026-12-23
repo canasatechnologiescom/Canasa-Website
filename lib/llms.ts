@@ -2,6 +2,7 @@ import { EMAIL, SITE_URL, SOCIAL } from './site';
 import { PROJECTS } from './projects';
 import { FAQS } from './faqs';
 import { TEAM, PHONE } from './seo';
+import { LANDINGS } from './landing';
 
 const u = (p: string) => `${SITE_URL}${p}`;
 
@@ -29,7 +30,11 @@ const PAGES = `## Pages
 - [About](${u('/about')}): team, history and how the team works
 - [Contact](${u('/contact')}): quote request form, email and WhatsApp
 - [Case study: Green Genie for Wankel Energy Systems](${u('/work/wankel-green-genie')}): a Next.js energy savings calculator
-- [Case study: VIA INDIGOS](${u('/work/via-indigos')}): a WordPress RFQ website for a contract manufacturer serving US buyers`;
+- [Case study: VIA INDIGOS](${u('/work/via-indigos')}): a WordPress RFQ website for a contract manufacturer serving US buyers
+- [Our work](${u('/work')}): all live client websites, with links
+- [All services](${u('/services')}) and [all industries](${u('/industries')})
+${LANDINGS.map((l) => `- [${l.title}](${u(l.path)}): ${l.description}`).join('\n')}
+- [Privacy policy](${u('/privacy')}) and [Terms of use](${u('/terms')})`;
 
 const SERVICES = `## Services
 
@@ -57,7 +62,7 @@ const projectLines = () =>
 const teamLines = () => TEAM.map((t) => `- ${t.name}: ${t.jobTitle}`).join('\n');
 
 const faqLines = () =>
-  [...FAQS.home, ...FAQS.webdev, ...FAQS.mfg].map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n');
+  [...FAQS.home, ...FAQS.webdev, ...FAQS.mfg, ...LANDINGS.flatMap((l) => l.faqs)].filter((f, i, a) => a.findIndex((g) => g.q === f.q) === i).map((f) => `### ${f.q}\n\n${f.a}`).join('\n\n');
 
 /** Short version: /llms.txt (the llmstxt.org format). */
 export function llmsTxt() {
@@ -94,10 +99,11 @@ ${SERVICES}
 
 ## Industries
 
-- Manufacturing and industrial suppliers: capability pages per process (CNC machining, casting, molding, sheet metal), RFQ forms that accept STEP, DWG and PDF drawings, certification pages (PPAP, ISO 9001, first article inspection), HubSpot or Salesforce integration.
-- Healthcare: practice and clinic sites with provider profiles, appointment booking and local SEO.
-- Automotive: dealer and service sites with inventory listings, test-drive and service booking forms.
-- Consumer goods: brand sites, DTC stores, retailer locators and product catalogues.
+- Manufacturing and industrial suppliers: capability pages per process (CNC machining, casting, molding, sheet metal), RFQ forms that accept STEP, DWG and PDF drawings, certification pages (PPAP, ISO 9001, first article inspection), HubSpot or Salesforce integration. Examples: VIA INDIGOS, Dalmia Technologies, Wankel Energy Systems.
+- Healthcare: treatment and specialty pages, provider and hospital profiles, patient enquiry and report submission. Example: MediGuide Worldwide.
+- Retail and eCommerce: stores and product catalogues with product ranges, search, checkout and trade quote requests. Examples: Zona Bath Accessories, Gaira Chemicals, Wrapped Theory.
+- Food and hospitality: menus, pickup and catering enquiries, WhatsApp ordering. Examples: Kulphis, Wrapped Theory.
+- Fintech: product and market pages, account sign-up paths, partner programmes. Example: Master Stroke.
 
 ## Live client websites
 

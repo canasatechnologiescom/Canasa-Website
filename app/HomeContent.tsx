@@ -43,7 +43,7 @@ export default function HomeContent() {
       </section>
       <section aria-label="Clients" style={{ borderTop: "1px solid #BCC7C4", borderBottom: "1px solid #BCC7C4", background: "#ECEFEA" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "28px 24px", display: "flex", flexWrap: "wrap", alignItems: "center", gap: "20px 48px" }}>
-          <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>{"Reviewed on "}<a href="#" style={{ color: "#102A30" }}>Clutch</a>{", "}<a href="#" style={{ color: "#102A30" }}>GoodFirms</a>{" and "}<a href="#" style={{ color: "#102A30" }}>DesignRush</a></p>
+          <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>{"Reviewed on Clutch, GoodFirms and DesignRush"}</p>
           <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>Clients we've built for</p>
           <ul style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", gap: "16px 44px", fontSize: "20px", fontWeight: "600", color: "#2F3E40", letterSpacing: "-0.01em" }}>
             <li>Wankel Energy Systems</li>
@@ -61,7 +61,7 @@ export default function HomeContent() {
       <section aria-labelledby="services-h" className="sec-t" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px 48px" }}>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "16px", marginBottom: "40px" }}>
           <h2 id="services-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700", maxWidth: "640px" }}>Four things we do, each with a clear scope and timeline.</h2>
-          <Link href="/services/website-development" style={{ fontWeight: "500" }}>All services</Link>
+          <Link href="/services" style={{ fontWeight: "500" }}>All services</Link>
         </div>
         <div style={{ borderTop: "1.5px solid #102A30" }}>
           <article style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px", padding: "28px 0", borderBottom: "1px solid #BCC7C4", alignItems: "baseline" }}>
@@ -70,17 +70,17 @@ export default function HomeContent() {
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>2–4 weeks<br />fixed scope</p>
           </article>
           <article style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px", padding: "28px 0", borderBottom: "1px solid #BCC7C4", alignItems: "baseline" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/website-development" style={{ textDecoration: "none" }}>eCommerce setup</Link></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/ecommerce-development" style={{ textDecoration: "none" }}>eCommerce setup</Link></h3>
             <p style={{ margin: "0", flex: "2 1 380px", color: "#2F3E40" }}>Shopify and custom stores with Stripe or PayPal checkout, tax and shipping set up, and a product catalogue your team can update without us.</p>
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>4–6 weeks<br />fixed scope</p>
           </article>
           <article style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px", padding: "28px 0", borderBottom: "1px solid #BCC7C4", alignItems: "baseline" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/website-development" style={{ textDecoration: "none" }}>Website maintenance</Link></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/website-maintenance" style={{ textDecoration: "none" }}>Website maintenance</Link></h3>
             <p style={{ margin: "0", flex: "2 1 380px", color: "#2F3E40" }}>A monthly plan covering updates, daily backups, uptime and security monitoring, and small content changes. Works for sites we didn't build too.</p>
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>Monthly<br />retainer</p>
           </article>
           <article style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px", padding: "28px 0", borderBottom: "1px solid #BCC7C4", alignItems: "baseline" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/website-development" style={{ textDecoration: "none" }}>IT services and integrations</Link></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/nextjs-development" style={{ textDecoration: "none" }}>IT services and integrations</Link></h3>
             <p style={{ margin: "0", flex: "2 1 380px", color: "#2F3E40" }}>Connecting your site to HubSpot, Salesforce, your ERP or payment provider, and automating the manual steps between them.</p>
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>Scoped per job<br />proposal in 2 days</p>
           </article>
@@ -92,7 +92,7 @@ export default function HomeContent() {
             <h2 id="work-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Sites we've built</h2>
             <p style={{ margin: "0", color: "#2F3E40", maxWidth: "620px" }}>Live websites for manufacturers, healthcare, food, retail and fintech companies in the US, UK, Middle East and beyond. Each one is still online, so you can click through and judge the work yourself.</p>
           </div>
-          <Link href="/work/via-indigos" style={{ fontWeight: "500" }}>Read the case studies</Link>
+          <Link href="/work" style={{ fontWeight: "500" }}>See all our work</Link>
         </div>
         <WorkRegister />
       </section>
@@ -128,15 +128,15 @@ export default function HomeContent() {
         <h2 id="ind-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 40px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Industries we know</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "0", borderTop: "1.5px solid #102A30" }}>
           <article style={{ padding: "24px 24px 24px 0", borderBottom: "1px solid #BCC7C4" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}><a href="#" style={{ textDecoration: "none" }}>Healthcare</a></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}><Link href="/industries/healthcare" style={{ textDecoration: "none" }}>Healthcare</Link></h3>
             <p style={{ margin: "0", color: "#2F3E40", fontSize: "16px" }}>Practice and clinic sites with provider profiles, appointment booking and pages patients can actually find on Google.</p>
           </article>
           <article style={{ padding: "24px 24px 24px 0", borderBottom: "1px solid #BCC7C4" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}><a href="#" style={{ textDecoration: "none" }}>Automotive</a></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}>Automotive</h3>
             <p style={{ margin: "0", color: "#2F3E40", fontSize: "16px" }}>Dealer and service sites with inventory listings, test-drive and service booking forms.</p>
           </article>
           <article style={{ padding: "24px 24px 24px 0", borderBottom: "1px solid #BCC7C4" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}><a href="#" style={{ textDecoration: "none" }}>Consumer goods</a></h3>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0 0 8px", fontSize: "20px", fontWeight: "700" }}><Link href="/industries/retail-and-ecommerce" style={{ textDecoration: "none" }}>Consumer goods</Link></h3>
             <p style={{ margin: "0", color: "#2F3E40", fontSize: "16px" }}>Brand sites and DTC stores, retailer locators and product catalogues.</p>
           </article>
           <article style={{ padding: "24px 24px 24px 0", borderBottom: "1px solid #BCC7C4" }}>

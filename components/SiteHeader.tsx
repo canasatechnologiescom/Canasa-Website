@@ -7,9 +7,9 @@ import { WHATSAPP_URL, EMAIL } from '@/lib/site';
 import WaIcon from './WaIcon';
 
 const NAV = [
-  { href: '/services/website-development', label: 'Services', match: '/services' },
-  { href: '/#work-h', label: 'Work', match: '/work' },
-  { href: '/industries/manufacturing', label: 'Industries', match: '/industries' },
+  { href: '/services', label: 'Services', match: '/services' },
+  { href: '/work', label: 'Work', match: '/work' },
+  { href: '/industries', label: 'Industries', match: '/industries' },
   { href: '/about', label: 'About', match: '/about' },
   { href: '/contact', label: 'Contact', match: '/contact' },
 ];

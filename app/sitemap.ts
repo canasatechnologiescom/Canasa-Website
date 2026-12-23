@@ -3,7 +3,7 @@ import { SITE_URL } from '@/lib/site';
 import { PROJECTS } from '@/lib/projects';
 
 // Update this date when page content changes meaningfully.
-const UPDATED = new Date('2026-12-23');
+const UPDATED = new Date('2026-12-24');
 
 const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
   { path: '', priority: 1, changeFrequency: 'weekly' },
@@ -13,6 +13,21 @@ const routes: { path: string; priority: number; changeFrequency: MetadataRoute.S
   { path: '/about', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/work/wankel-green-genie', priority: 0.7, changeFrequency: 'yearly' },
   { path: '/work/via-indigos', priority: 0.7, changeFrequency: 'yearly' },
+  { path: '/services', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/services/ecommerce-development', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/services/website-maintenance', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/services/wordpress-development', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/services/nextjs-development', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/industries', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/industries/healthcare', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/industries/retail-and-ecommerce', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/industries/food-and-hospitality', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/industries/fintech', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/web-development-company-usa', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/web-development-company-uk', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/work', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/privacy', priority: 0.2, changeFrequency: 'yearly' },
+  { path: '/terms', priority: 0.2, changeFrequency: 'yearly' },
   { path: '/llms.txt', priority: 0.3, changeFrequency: 'monthly' },
 ];
 

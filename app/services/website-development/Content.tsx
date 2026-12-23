@@ -9,7 +9,7 @@ export default function WebsiteDevelopment() {
       <nav aria-label="Breadcrumb" style={{ maxWidth: "1200px", margin: "0 auto", padding: "24px 24px 0", fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>
         <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", gap: "8px" }}>
           <li><Link href="/" style={{ color: "#4C5A5C" }}>Home</Link>{" /"}</li>
-          <li><Link href="/services/website-development" style={{ color: "#4C5A5C" }}>Services</Link>{" /"}</li>
+          <li><Link href="/services" style={{ color: "#4C5A5C" }}>Services</Link>{" /"}</li>
           <li aria-current="page">Website development</li>
         </ol>
       </nav>

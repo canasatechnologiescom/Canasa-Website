@@ -70,7 +70,7 @@ export default function ContactForm() {
       Send me occasional emails from Canasa Technologies about website tips. No spam, unsubscribe any time.
     </label>
     <button type="submit" disabled={status === "sending"} style={{ gridColumn: "1 / -1", font: "inherit", fontWeight: "500", background: "#035063", color: "#FFFFFF", border: "0", padding: "16px 28px", minHeight: "48px", cursor: "pointer" }}>{status === "sending" ? "Sending…" : "Send enquiry"}</button>
-    <p style={{ gridColumn: "1 / -1", margin: "0", fontSize: "13px", color: "#4C5A5C" }}>{"We only use your details to reply to this enquiry. "}<a href="#">Privacy policy</a></p>
+    <p style={{ gridColumn: "1 / -1", margin: "0", fontSize: "13px", color: "#4C5A5C" }}>{"We only use your details to reply to this enquiry. "}<a href="/privacy">Privacy policy</a></p>
     {message && <p role="status" aria-live="polite" style={{ gridColumn: "1 / -1", margin: "0", fontSize: "15px", color: status === "error" ? "#B42318" : "#035063" }}>{message}</p>}
   </form>
   );

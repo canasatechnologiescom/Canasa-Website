@@ -9,7 +9,7 @@ export default function Manufacturing() {
       <nav aria-label="Breadcrumb" style={{ maxWidth: "1200px", margin: "0 auto", padding: "24px 24px 0", fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>
         <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "flex", flexWrap: "wrap", gap: "8px" }}>
           <li><Link href="/" style={{ color: "#4C5A5C" }}>Home</Link>{" /"}</li>
-          <li><a href="#" style={{ color: "#4C5A5C" }}>Industries</a>{" /"}</li>
+          <li><Link href="/industries" style={{ color: "#4C5A5C" }}>Industries</Link>{" /"}</li>
           <li aria-current="page">Manufacturing</li>
         </ol>
       </nav>
@@ -106,8 +106,6 @@ export default function Manufacturing() {
         <h2 id="rel-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 24px", fontSize: "24px", letterSpacing: "-0.02em", fontWeight: "700" }}>Related</h2>
         <ul style={{ margin: "0", padding: "0", listStyle: "none", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "24px" }}>
           <li style={{ borderTop: "1.5px solid #102A30", paddingTop: "14px" }}><Link href="/services/website-development" style={{ fontWeight: "600" }}>Website development services</Link></li>
-          <li style={{ borderTop: "1.5px solid #102A30", paddingTop: "14px" }}><a href="#" style={{ fontWeight: "600" }}>HubSpot and Salesforce integrations</a></li>
-          <li style={{ borderTop: "1.5px solid #102A30", paddingTop: "14px" }}><a href="#" style={{ fontWeight: "600" }}>Guide: what to put on a manufacturing website</a></li>
         </ul>
       </section>
       <section aria-label="Get in touch" style={{ background: "#023B49", color: "#F2F5F4" }}>

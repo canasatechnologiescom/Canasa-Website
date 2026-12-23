@@ -23,19 +23,21 @@ export default function SiteFooter() {
           <p style={label}>Services</p>
           <ul style={list}>
             <li><Link href="/services/website-development">Website development</Link></li>
-            <li><Link href="/services/website-development">eCommerce setup</Link></li>
-            <li><Link href="/services/website-development">Website maintenance</Link></li>
-            <li><Link href="/services/website-development">IT services</Link></li>
+            <li><Link href="/services/ecommerce-development">eCommerce development</Link></li>
+            <li><Link href="/services/website-maintenance">Website maintenance</Link></li>
+            <li><Link href="/services/wordpress-development">WordPress development</Link></li>
+            <li><Link href="/services/nextjs-development">Next.js development</Link></li>
           </ul>
         </nav>
         <nav aria-label="Company">
           <p style={label}>Company</p>
           <ul style={list}>
             <li><Link href="/about">About</Link></li>
-            <li><Link href="/work/via-indigos">Case studies</Link></li>
+            <li><Link href="/work">Our work</Link></li>
+            <li><Link href="/industries">Industries</Link></li>
             <li><Link href="/contact">Contact</Link></li>
-            <li><a href="#">Privacy policy</a></li>
-            <li><a href="#">Terms</a></li>
+            <li><Link href="/privacy">Privacy policy</Link></li>
+            <li><Link href="/terms">Terms</Link></li>
           </ul>
         </nav>
         <nav aria-label="Social">
