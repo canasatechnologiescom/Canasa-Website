@@ -1,4 +1,4 @@
-export const EMAIL = 'info@canasatechnologies.com';
+export const EMAIL = 'canasatechnologies.com@gmail.com';
 export const WHATSAPP_NUMBER = '919654907678';
 export const WHATSAPP_MESSAGE =
   'Hello Canasa Technologies, I would like to discuss a website project for my business. Could you please share the next steps and a suitable time for a call? Thank you.';

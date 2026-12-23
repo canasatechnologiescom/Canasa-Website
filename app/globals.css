@@ -493,3 +493,5 @@ button:disabled { opacity: .7; cursor: wait !important; }
 .legal p, .legal li { color: #2F3E40; }
 .legal ul { padding-left: 1.2em; }
 .legal li { margin: 6px 0; }
+@media (min-width: 761px) { .quote-2 > blockquote, .quote-2 > figcaption { margin-left: 188px !important; } }
+a[href^="mailto:"] { overflow-wrap: anywhere; }

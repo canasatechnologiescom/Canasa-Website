@@ -90,6 +90,10 @@ export default function WankelGreenGenie() {
             </figure>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The result</h2>
             <p style={{ margin: "0", color: "#2F3E40" }}>Since launch, Green Genie has run more than 300 calculations and brought Wankel more than 85 enquiries from plants that had already seen their own estimated savings before getting in touch.</p>
+            <figure style={{ margin: "40px 0 0", padding: "32px 0", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
+              <blockquote className="quote" style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>{"\u201CWe truly appreciate their commitment, creativity, and seamless collaboration, and would happily recommend them to anyone looking for a reliable website development partner.\u201D"}</blockquote>
+              <figcaption style={{ marginTop: "16px", fontSize: "15px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Sumant</strong>, Business Development Manager, Wankel Energy Systems</figcaption>
+            </figure>
           </div>
         </div>
       </article>

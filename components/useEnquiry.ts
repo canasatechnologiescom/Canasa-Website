@@ -48,8 +48,8 @@ export function useEnquiry(source: 'home' | 'contact') {
       setStatus('error');
       setMessage(
         err instanceof Error
-          ? `${err.message} You can also email info@canasatechnologies.com.`
-          : 'Something went wrong. Please email info@canasatechnologies.com.'
+          ? `${err.message} You can also email canasatechnologies.com@gmail.com.`
+          : 'Something went wrong. Please email canasatechnologies.com@gmail.com.'
       );
     }
   }

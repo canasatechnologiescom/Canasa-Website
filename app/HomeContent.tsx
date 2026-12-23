@@ -153,12 +153,16 @@ export default function HomeContent() {
             <blockquote className="quote" style={{ margin: "0", fontSize: "28px", lineHeight: "1.35", letterSpacing: "-0.01em", fontWeight: "500" }}>“We'd worked with other agencies before. Canasa were the quickest to respond, and they understood our brand straight away. Our WordPress site had a lot of unusual requirements, and they rebuilt the whole thing in about six weeks, from cleaning up the database to every detail on the front end.”</blockquote>
             <figcaption style={{ marginTop: "20px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>{", Founder and CEO, VIA INDIGOS. "}<a href="https://www.viaindigos.com">See the site</a></figcaption>
           </figure>
+          <figure className="quote-2" style={{ margin: "8px 0 0", flex: "1 1 100%", borderTop: "1px solid #BCC7C4", paddingTop: "32px" }}>
+            <blockquote className="quote" style={{ margin: "0", maxWidth: "860px", fontSize: "22px", lineHeight: "1.45", fontWeight: "500" }}>{"\u201CWe truly appreciate their commitment, creativity, and seamless collaboration, and would happily recommend them to anyone looking for a reliable website development partner.\u201D"}</blockquote>
+            <figcaption style={{ marginTop: "16px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Sumant</strong>{", Business Development Manager, Wankel Energy Systems. "}<Link href="/work/wankel-green-genie">Read the case study</Link></figcaption>
+          </figure>
         </div>
       </section>
       <section aria-labelledby="faq-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <div style={{ flex: "1 1 320px" }}>
           <h2 id="faq-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 16px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Questions people ask before hiring us</h2>
-          <p style={{ margin: "0", color: "#2F3E40" }}>{"Something else? "}<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>{" or email "}<a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a>.</p>
+          <p style={{ margin: "0", color: "#2F3E40" }}>{"Something else? "}<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>{" or email "}<a href="mailto:canasatechnologies.com@gmail.com">canasatechnologies.com@gmail.com</a>.</p>
         </div>
         <div style={{ flex: "2 1 600px", borderTop: "1.5px solid #102A30" }}>
           <details open style={{ borderBottom: "1px solid #BCC7C4", padding: "22px 0" }}>
@@ -198,7 +202,7 @@ export default function HomeContent() {
           <div style={{ flex: "1 1 420px" }}>
             <h2 id="cta-h" style={{ fontStretch: "110%", fontFamily: "var(--sans)", margin: "0 0 20px", fontSize: "40px", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>Tell us what you need. You'll have a written proposal within 2 working days.</h2>
             <p style={{ margin: "0 0 32px", color: "#A9C3C7" }}>Or skip the form:</p>
-            <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:info@canasatechnologies.com" style={{ color: "#F2F5F4" }}>info@canasatechnologies.com</a></p>
+            <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:canasatechnologies.com@gmail.com" style={{ color: "#F2F5F4" }}>canasatechnologies.com@gmail.com</a></p>
             <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hello%20Canasa%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20website%20project%20for%20my%20business.%20Could%20you%20please%20share%20the%20next%20steps%20and%20a%20suitable%20time%20for%20a%20call%3F%20Thank%20you." style={{ color: "#F2F5F4" }}>Chat with us on WhatsApp</a></p>
           </div>
           <EnquiryForm />
