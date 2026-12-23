@@ -80,8 +80,8 @@ export default function HomeContent() {
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>Monthly<br />retainer</p>
           </article>
           <article style={{ display: "flex", flexWrap: "wrap", gap: "12px 32px", padding: "28px 0", borderBottom: "1px solid #BCC7C4", alignItems: "baseline" }}>
-            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/nextjs-development" style={{ textDecoration: "none" }}>IT services and integrations</Link></h3>
-            <p style={{ margin: "0", flex: "2 1 380px", color: "#2F3E40" }}>Connecting your site to HubSpot, Salesforce, your ERP or payment provider, and automating the manual steps between them.</p>
+            <h3 style={{ fontFamily: "var(--sans)", margin: "0", flex: "1 1 240px", fontSize: "24px", fontWeight: "700" }}><Link href="/services/custom-software-development" style={{ textDecoration: "none" }}>Custom software, CRMs and ERPs</Link></h3>
+            <p style={{ margin: "0", flex: "2 1 380px", color: "#2F3E40" }}>Business applications built around how your team works: CRMs, ERPs, client portals and internal tools, connected to your website, payments and accounts.</p>
             <p style={{ margin: "0", flex: "0 0 180px", fontFamily: "var(--sans)", fontSize: "14px", color: "#2F3E40" }}>Scoped per job<br />proposal in 2 days</p>
           </article>
         </div>
@@ -194,7 +194,7 @@ export default function HomeContent() {
       <section aria-labelledby="summary-h" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 72px" }}>
         <div style={{ borderTop: "1px solid #BCC7C4", paddingTop: "28px" }}>
           <h2 id="summary-h" className="sr-only">About Canasa Technologies</h2>
-          <p style={{ margin: "0", maxWidth: "68ch", fontSize: "16px", color: "#4C5A5C" }}>Canasa Technologies is a web development company, founded in 2023, that builds business websites, eCommerce stores and custom web apps (React, Next.js, Angular, Node.js, MongoDB, SQL) for small and mid-sized companies in the United States and the United Kingdom. It also offers monthly website maintenance and integration work. Typical build time is 2 to 6 weeks. Work is done as fixed-scope projects or monthly retainers, with calls during US Eastern and UK business hours. Clients include healthcare, automotive, consumer goods and manufacturing businesses.</p>
+          <p style={{ margin: "0", maxWidth: "68ch", fontSize: "16px", color: "#4C5A5C" }}>Canasa Technologies is a web development company, founded in 2023, that builds business websites, eCommerce stores and custom software such as CRMs and ERPs (React, Next.js, Angular, Node.js, MongoDB, SQL) for small and mid-sized companies in the United States and the United Kingdom. It also offers monthly website maintenance and integration work. Typical build time is 2 to 6 weeks. Work is done as fixed-scope projects or monthly retainers, with calls during US Eastern and UK business hours. Clients include healthcare, automotive, consumer goods and manufacturing businesses.</p>
         </div>
       </section>
       <section aria-labelledby="cta-h" style={{ background: "#023B49", color: "#F2F5F4" }}>

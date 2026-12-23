@@ -34,7 +34,9 @@ const SERVICES = [
   'eCommerce website development',
   'Website maintenance',
   'Website redesign',
-  'Custom web application development',
+  'Custom software and web application development',
+  'Custom CRM development',
+  'Custom ERP development',
   'CRM, payment and API integration',
   'Technical SEO',
 ];
@@ -64,6 +66,7 @@ export function organizationSchema() {
     knowsAbout: [
       'Website development', 'eCommerce', 'Next.js', 'React', 'WordPress', 'WooCommerce', 'Shopify',
       'Node.js', 'MongoDB', 'Technical SEO', 'Manufacturing websites', 'RFQ forms', 'Website maintenance',
+      'Custom software development', 'CRM development', 'ERP development', 'Web applications',
     ],
     sameAs: SOCIAL.map((s) => s.href),
     contactPoint: [

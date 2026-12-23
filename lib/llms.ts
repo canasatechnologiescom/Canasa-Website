@@ -6,7 +6,7 @@ import { LANDINGS } from './landing';
 
 const u = (p: string) => `${SITE_URL}${p}`;
 
-const SUMMARY = `> Canasa Technologies is a website development company founded in April 2023 and based in New Delhi, India. It designs, builds and maintains business websites, eCommerce stores and custom web apps for small and mid-sized companies in the United States, the United Kingdom and India. Projects are fixed-scope, most go live in 2 to 6 weeks, and the same team maintains the site after launch. Work is done during US Eastern and UK business hours.`;
+const SUMMARY = `> Canasa Technologies is a website development company founded in April 2023 and based in New Delhi, India. It designs, builds and maintains business websites, eCommerce stores and custom software (including CRMs and ERPs) for small and mid-sized companies in the United States, the United Kingdom and India. Projects are fixed-scope, most go live in 2 to 6 weeks, and the same team maintains the site after launch. Work is done during US Eastern and UK business hours.`;
 
 const FACTS = `## Key facts
 
@@ -41,7 +41,10 @@ const SERVICES = `## Services
 - Website development: company sites and landing pages, mobile-first, with copy help, on-page SEO and Google Analytics. 2 to 4 weeks, fixed scope.
 - eCommerce setup: Shopify and custom stores with Stripe or PayPal checkout, tax and shipping set up, and a catalogue the client can update. 4 to 6 weeks, fixed scope.
 - Website maintenance: monthly plan with updates, daily backups, uptime and security monitoring and small content changes. Also for sites Canasa did not build.
-- IT services and integrations: connecting websites to HubSpot, Salesforce, ERPs and payment providers, and automating manual steps. Proposal within 2 days.
+- Custom software: CRMs, ERPs, client and dealer portals, and internal tools built on React, Next.js and Node.js with MongoDB or SQL. Built in fixed-scope phases; the client owns the code and pays no licence fees.
+- Custom CRM development: lead capture from website, WhatsApp and email, the client's own pipeline stages, follow-up reminders, customer history and reports.
+- Custom ERP development: orders and quotations, inventory, purchasing, production and job cards, invoicing and payments, and reports, built one module at a time.
+- Integrations: connecting websites and software to HubSpot, Salesforce, accounting, ERPs and payment providers, and automating manual steps. Proposal within 2 days.
 
 ### Website packages
 

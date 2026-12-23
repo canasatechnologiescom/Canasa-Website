@@ -27,6 +27,7 @@ export default function SiteFooter() {
             <li><Link href="/services/website-maintenance">Website maintenance</Link></li>
             <li><Link href="/services/wordpress-development">WordPress development</Link></li>
             <li><Link href="/services/nextjs-development">Next.js development</Link></li>
+            <li><Link href="/services/custom-software-development">Custom software, CRM and ERP</Link></li>
           </ul>
         </nav>
         <nav aria-label="Company">
