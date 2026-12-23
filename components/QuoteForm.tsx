@@ -36,7 +36,7 @@ export default function QuoteForm() {
       A few lines about the project
       <textarea name="message" rows={4} style={{ font: "inherit", fontSize: "16px", padding: "12px", background: "#034A5B", color: "#F2F5F4", border: "1px solid #2E6676" }}></textarea>
     </label>
-    <button type="submit" disabled={status === "sending"} style={{ gridColumn: "1 / -1", justifySelf: "start", font: "inherit", fontWeight: "500", background: "#FFFFFF", color: "#023B49", border: "0", padding: "16px 28px", minHeight: "44px", cursor: "pointer" }}>{status === "sending" ? "Sending…" : "Send and book a call"}</button>
+    <button type="submit" disabled={status === "sending"} style={{ gridColumn: "1 / -1", justifySelf: "start", font: "inherit", fontWeight: "500", background: "#FFFFFF", color: "#023B49", border: "0", padding: "16px 28px", minHeight: "44px", cursor: "pointer" }}>{status === "sending" ? "Sending…" : "Send enquiry"}</button>
     {message && <p role="status" aria-live="polite" style={{ gridColumn: "1 / -1", margin: "0", fontSize: "15px", color: status === "error" ? "#FF8A80" : "#9ED6DD" }}>{message}</p>}
   </form>
   );

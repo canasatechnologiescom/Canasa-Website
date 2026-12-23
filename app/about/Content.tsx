@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '@/lib/site';
+import WaIcon from '@/components/WaIcon';
 import Link from 'next/link';
 import LiveSitePreview from '@/components/LiveSitePreview';
 
@@ -91,7 +93,7 @@ export default function About() {
             <p style={{ margin: "0 0 8px", fontSize: "28px", fontWeight: "600", letterSpacing: "-0.02em" }}>Talk to the people who'd build your site.</p>
             <p style={{ margin: "0", color: "#A9C3C7" }}>Calls available during US Eastern and UK business hours.</p>
           </div>
-          <Link href="/contact" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a>
         </div>
       </section>
     </main>

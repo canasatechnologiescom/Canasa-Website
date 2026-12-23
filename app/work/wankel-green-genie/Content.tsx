@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '@/lib/site';
+import WaIcon from '@/components/WaIcon';
 import Link from 'next/link';
 
 /* eslint-disable @next/next/no-img-element */
@@ -100,7 +102,7 @@ export default function WankelGreenGenie() {
       <section aria-label="Get a quote" style={{ background: "#023B49", color: "#F2F5F4" }}>
         <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ margin: "0", fontSize: "30px", fontWeight: "600", letterSpacing: "-0.02em", maxWidth: "680px" }}>Want a site that brings in work like this? Get a written proposal in 2 working days.</p>
-          <Link href="/contact" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a>
         </div>
       </section>
     </main>

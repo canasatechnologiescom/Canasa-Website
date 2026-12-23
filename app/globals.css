@@ -256,7 +256,7 @@ button:disabled { opacity: .7; cursor: wait !important; }
 .main-nav { display: flex; gap: 28px; font-size: 15px; font-weight: 500; }
 .main-nav a { text-decoration: none; padding: 6px 0; }
 .main-nav a.is-active { text-decoration: underline; text-underline-offset: 6px; }
-.site-header__cta { background: var(--petrol); color: #fff; text-decoration: none; font-weight: 500; font-size: 15px; padding: 12px 20px; min-height: 44px; display: inline-flex; align-items: center; }
+.site-header__cta { gap: 9px; background: var(--petrol); color: #fff; text-decoration: none; font-weight: 500; font-size: 15px; padding: 12px 20px; min-height: 44px; display: inline-flex; align-items: center; }
 .site-header__cta:hover { color: #fff; background: var(--petrol-deep); }
 .site-header__cta-text { font-size: 14px; }
 .menu-btn, .phone-menu { display: none; }
@@ -290,7 +290,7 @@ button:disabled { opacity: .7; cursor: wait !important; }
   .phone-menu nav a[aria-current="page"] { color: var(--petrol); }
   .phone-menu__actions { display: grid; gap: 10px; margin-top: 28px; }
   .phone-menu__primary, .phone-menu__secondary {
-    display: flex; align-items: center; justify-content: center; min-height: 52px; font-weight: 500; font-size: 16px; text-decoration: none;
+    display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; font-weight: 500; font-size: 16px; text-decoration: none;
   }
   .phone-menu__primary { background: var(--petrol); color: #fff; }
   .phone-menu__secondary { border: 1px solid var(--ink); }

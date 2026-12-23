@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '@/lib/site';
+import WaIcon from '@/components/WaIcon';
 import Link from 'next/link';
 
 /* eslint-disable @next/next/no-img-element */
@@ -15,7 +17,7 @@ export default function WebsiteDevelopment() {
         <div style={{ flex: "2 1 600px", minWidth: "0" }}>
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(38px, 4.8vw, 60px)", lineHeight: "1.05", letterSpacing: "-0.02em", fontWeight: "700" }}>Website development for growing businesses, scoped up front and live in 2 to 4 weeks.</h1>
           <p style={{ margin: "24px 0 0", fontSize: "20px", color: "#2F3E40", maxWidth: "640px" }}>We design and build business websites that load quickly on a phone, show up on Google for what you sell, and turn visitors into calls and enquiries. You own the site and every login.</p>
-          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See a recent project</Link></div>
+          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See a recent project</Link></div>
         </div>
         <aside aria-label="At a glance" style={{ flex: "1 1 320px", background: "#ECEFEA", border: "1px solid #102A30", padding: "28px" }}>
           <h2 style={{ fontStretch: "118%", margin: "0 0 16px", fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500" }}>At a glance</h2>
@@ -156,7 +158,7 @@ export default function WebsiteDevelopment() {
       <section aria-label="Get a quote" style={{ borderTop: "1px solid #BCC7C4", background: "#ECEFEA" }}>
         <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "56px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ margin: "0", fontSize: "28px", fontWeight: "600", letterSpacing: "-0.02em", maxWidth: "640px" }}>Get a written proposal for your website within 2 working days.</p>
-          <Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a>
         </div>
       </section>
     </main>

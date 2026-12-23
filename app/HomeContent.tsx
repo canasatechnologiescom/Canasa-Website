@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '@/lib/site';
+import WaIcon from '@/components/WaIcon';
 import Link from 'next/link';
 import LaptopMockup from '@/components/LaptopMockup';
 import WorkRegister from '@/components/WorkRegister';
@@ -11,7 +13,7 @@ export default function HomeContent() {
         <div style={{ flex: "1 1 560px", minWidth: "0" }}>
           <h1 id="hero-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(38px, 4.9vw, 64px)", lineHeight: "1.02", letterSpacing: "-0.02em", fontWeight: "700" }}>We build your website, then stay on to keep it running.</h1>
           <p style={{ margin: "28px 0 0", fontSize: "20px", color: "#2F3E40", maxWidth: "600px" }}>A senior web team for businesses in the US and UK, working on your hours. Most sites go live in 2 to 6 weeks, scoped and agreed in writing before we write a line of code. After launch, the same people handle updates, backups and fixes.</p>
-          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "36px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/#work-h" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See our work</Link></div>
+          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "36px" }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a><Link href="/#work-h" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See our work</Link></div>
           <p style={{ margin: "24px 0 0", fontSize: "15px", color: "#4C5A5C" }}>{"Rated 4.3 on Clutch from 32 reviews, with 40+ projects delivered since 2023"}</p>
         </div>
         <aside aria-label="Latest project" style={{ flex: "1 1 400px", minWidth: "0", background: "#ECEFEA", border: "1px solid #BCC7C4" }}>
@@ -156,7 +158,7 @@ export default function HomeContent() {
       <section aria-labelledby="faq-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <div style={{ flex: "1 1 320px" }}>
           <h2 id="faq-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 16px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Questions people ask before hiring us</h2>
-          <p style={{ margin: "0", color: "#2F3E40" }}>{"Something else? "}<Link href="/contact">Book a call</Link>{" or email "}<a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a>.</p>
+          <p style={{ margin: "0", color: "#2F3E40" }}>{"Something else? "}<a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a>{" or email "}<a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a>.</p>
         </div>
         <div style={{ flex: "2 1 600px", borderTop: "1.5px solid #102A30" }}>
           <details open style={{ borderBottom: "1px solid #BCC7C4", padding: "22px 0" }}>

@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { WHATSAPP_URL, EMAIL } from '@/lib/site';
+import WaIcon from './WaIcon';
 
 const NAV = [
   { href: '/services/website-development', label: 'Services', match: '/services' },
@@ -64,7 +65,7 @@ export default function SiteHeader() {
           {isContact ? (
             <a href={`mailto:${EMAIL}`} className="site-header__cta-text">{EMAIL}</a>
           ) : (
-            <Link href="/contact" className="site-header__cta">Book a call</Link>
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="site-header__cta"><WaIcon size={17} />Chat on WhatsApp</a>
           )}
           <button
             type="button"
@@ -89,8 +90,8 @@ export default function SiteHeader() {
             })}
           </nav>
           <div className="phone-menu__actions">
-            <Link href="/contact" className="phone-menu__primary" onClick={() => setOpen(false)}>Book a call</Link>
-            <a href={WHATSAPP_URL} className="phone-menu__secondary">Chat on WhatsApp</a>
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="phone-menu__primary"><WaIcon />Chat on WhatsApp</a>
+            <Link href="/contact" className="phone-menu__secondary" onClick={() => setOpen(false)}>Send an enquiry</Link>
             <a href={`mailto:${EMAIL}`} className="phone-menu__email">{EMAIL}</a>
           </div>
           <p className="phone-menu__note">Working hours that overlap with New York and London.</p>

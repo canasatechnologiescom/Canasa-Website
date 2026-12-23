@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '@/lib/site';
+import WaIcon from '@/components/WaIcon';
 import Link from 'next/link';
 
 /* eslint-disable @next/next/no-img-element */
@@ -15,7 +17,7 @@ export default function Manufacturing() {
         <div style={{ flex: "3 1 600px", minWidth: "0" }}>
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(36px, 4.6vw, 58px)", lineHeight: "1.06", letterSpacing: "-0.02em", fontWeight: "700" }}>Websites for manufacturers that turn engineering drawings into quote requests.</h1>
           <p style={{ margin: "24px 0 0", fontSize: "20px", color: "#2F3E40", maxWidth: "660px" }}>Procurement teams judge a supplier by its website before they ever call. We build manufacturing sites that answer their questions fast: what you make, to what tolerance, how quality is checked, and how to send an RFQ.</p>
-          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Read the VIA INDIGOS case study</Link></div>
+          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Read the VIA INDIGOS case study</Link></div>
         </div>
         <aside aria-label="Proof" style={{ flex: "2 1 340px", background: "#023B49", color: "#F2F5F4", padding: "28px" }}>
           <p style={{ margin: "0 0 8px", fontFamily: "var(--sans)", fontSize: "14px", color: "#9ED6DD" }}>Recent project</p>
@@ -108,10 +110,10 @@ export default function Manufacturing() {
           <li style={{ borderTop: "1.5px solid #102A30", paddingTop: "14px" }}><a href="#" style={{ fontWeight: "600" }}>Guide: what to put on a manufacturing website</a></li>
         </ul>
       </section>
-      <section aria-label="Book a call" style={{ background: "#023B49", color: "#F2F5F4" }}>
+      <section aria-label="Get in touch" style={{ background: "#023B49", color: "#F2F5F4" }}>
         <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "30px", fontWeight: "700", letterSpacing: "-0.02em", maxWidth: "680px" }}>Tell us what you make. We'll show you what your buyers need to see.</p>
-          <Link href="/contact" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: "10px" }}><WaIcon />Chat with us on WhatsApp</a>
         </div>
       </section>
     </main>
