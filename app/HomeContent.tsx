@@ -146,7 +146,7 @@ export default function HomeContent() {
       <section aria-labelledby="quote-h" style={{ background: "#ECEFEA", borderTop: "1px solid #BCC7C4", borderBottom: "1px solid #BCC7C4" }}>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
           <h2 id="quote-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" }}>What clients say</h2>
-          <div style={{ flex: "0 0 140px", height: "140px", background: "#E2E7E3", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center" }}><span className="ph">[Mandeep photo]</span></div>
+          <img src="/team/mandeep-singh-via-indigos.webp" alt="Mandeep Singh, Founder and CEO of VIA INDIGOS" width={140} height={140} loading="lazy" style={{ flex: "0 0 140px", width: "140px", height: "140px", objectFit: "cover", display: "block" }} />
           <figure style={{ margin: "0", flex: "1 1 560px" }}>
             <blockquote style={{ margin: "0", fontSize: "28px", lineHeight: "1.35", letterSpacing: "-0.01em", fontWeight: "500" }}>“We'd worked with other agencies before. Canasa were the quickest to respond, and they understood our brand straight away. Our WordPress site had a lot of unusual requirements, and they rebuilt the whole thing in about six weeks, from cleaning up the database to every detail on the front end.”</blockquote>
             <figcaption style={{ marginTop: "20px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>{", Founder and CEO, VIA INDIGOS. "}<a href="https://www.viaindigos.com">See the site</a></figcaption>

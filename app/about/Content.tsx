@@ -9,7 +9,11 @@ export default function About() {
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(36px, 4.6vw, 56px)", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>A web team that's still answering after launch day.</h1>
           <p style={{ margin: "28px 0 0", fontSize: "19px", color: "#2F3E40", maxWidth: "640px" }}>{"Canasa Technologies started in April 2023 and builds websites for small and mid-sized businesses in the US and UK. "}<span className="ph">[One or two honest sentences on why you started it, in the founder's voice. For example: what you saw going wrong for small businesses and their websites.]</span></p>
         </div>
-        <div style={{ flex: "2 1 340px", aspectRatio: "4 / 5", background: "#E2E7E3", border: "1px solid #BCC7C4", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", padding: "24px", boxSizing: "border-box" }}><span className="ph">[Real photo of the team or office, not stock]</span></div>
+        <figure style={{ flex: "2 1 380px", margin: "0", minWidth: "0" }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/team/team-at-work.webp" alt="Canasa Technologies developers working on laptops at our office in New Delhi" width={1280} height={854} loading="eager" fetchPriority="high" style={{ display: "block", width: "100%", height: "auto", background: "#E2E7E3" }} />
+          <figcaption style={{ marginTop: "10px", fontSize: "14px", color: "#4C5A5C" }}>The delivery team at work in our New Delhi office.</figcaption>
+        </figure>
       </section>
       <section aria-label="Company facts" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 80px" }}>
         <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
@@ -23,7 +27,7 @@ export default function About() {
           </div>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Clients on maintenance</dt>
-            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}><span className="ph">[N]</span></dd>
+            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}>8+</dd>
           </div>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Team</dt>
@@ -35,12 +39,12 @@ export default function About() {
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
           <h2 id="team-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>The people you'll work with</h2>
           <p style={{ margin: "0 0 40px", color: "#2F3E40", maxWidth: "620px" }}>Real names, real faces. The same people plan, build and look after your site.</p>
-          <h3 style={{ margin: "0 0 20px", fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500", color: "#035063" }}>Leadership</h3>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "32px", marginBottom: "64px" }}>
+          <h3 style={{ margin: "0 0 12px", fontFamily: "var(--sans)", fontSize: "15px", fontWeight: "600", color: "#035063" }}>Leadership</h3>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 320px), 1fr))", columnGap: "40px", borderTop: "1.5px solid #102A30", marginBottom: "56px" }}>
             {LEADERSHIP.map((m) => <TeamCard key={m.first} member={m} />)}
           </div>
-          <h3 style={{ margin: "0 0 20px", fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500", color: "#035063" }}>Delivery team</h3>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "32px" }}>
+          <h3 style={{ margin: "0 0 12px", fontFamily: "var(--sans)", fontSize: "15px", fontWeight: "600", color: "#035063" }}>Delivery team</h3>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(min(100%, 320px), 1fr))", columnGap: "40px", borderTop: "1.5px solid #102A30" }}>
             {DELIVERY.map((m) => <TeamCard key={m.first} member={m} />)}
           </div>
         </div>
@@ -99,7 +103,7 @@ type Member = { first: string; last?: string; role: string; line: string; photo?
 // Ordered by seniority. Photos live in public/team/ (square, 800×800). Add a LinkedIn URL to show the link; leave `last` empty to show a [Surname] placeholder.
 const LEADERSHIP: Member[] = [
   { first: 'Kanav', last: 'Bansal', photo: '/team/kanav-bansal.jpg', role: 'Founder & Lead Project Manager', line: 'Sets company direction, owns client relationships and signs off scope, timelines and delivery.' },
-  { first: 'Sumant', last: 'Bansal', photo: '/team/sumant-bansal.jpg', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
+  { first: 'Sumant', last: 'Bansal', photo: '/team/sumant-bansal.jpg?v=2', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
   { first: 'Naman', last: 'Chaudhary', photo: '/team/naman-chaudhary.jpg', role: 'Lead Technology Consultant', line: 'Leads technical architecture, chooses the stack and reviews every build before launch.' },
 ];
 
@@ -110,20 +114,23 @@ const DELIVERY: Member[] = [
 ];
 
 function TeamCard({ member: m }: { member: Member }) {
+  const name = `${m.first}${m.last ? ' ' + m.last : ''}`;
   return (
-    <article>
+    <article style={{ display: "grid", gridTemplateColumns: "104px 1fr", gap: "20px", alignItems: "start", padding: "24px 0", borderBottom: "1px solid #BCC7C4" }}>
       {m.photo ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={m.photo} alt={`${m.first}${m.last ? ' ' + m.last : ''}, ${m.role}`} width={800} height={800} loading="lazy" style={{ display: "block", width: "100%", height: "auto", aspectRatio: "1 / 1", objectFit: "cover", background: "#E2E7E3" }} />
+        <img src={m.photo} alt={`${name}, ${m.role}`} width={208} height={208} loading="lazy" style={{ display: "block", width: "104px", height: "104px", objectFit: "cover", objectPosition: "center 30%", background: "#E2E7E3" }} />
       ) : (
-        <div style={{ aspectRatio: "1 / 1", background: "#E2E7E3", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
+        <div style={{ width: "104px", height: "104px", background: "#E2E7E3", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
       )}
-      <h4 style={{ fontFamily: "var(--sans)", margin: "16px 0 2px", fontSize: "20px", letterSpacing: "-0.02em", fontWeight: "700" }}>
-        {m.first} {m.last ? m.last : <span className="ph">[Surname]</span>}
-      </h4>
-      <p style={{ margin: "0", fontSize: "15px", color: "#035063", fontWeight: "600" }}>{m.role}</p>
-      <p style={{ margin: "10px 0 0", fontSize: "15px", color: "#2F3E40" }}>{m.line}</p>
-      {m.linkedin ? <a href={m.linkedin} style={{ fontSize: "15px" }}>LinkedIn</a> : null}
+      <div style={{ minWidth: 0 }}>
+        <h4 style={{ fontFamily: "var(--sans)", margin: "0 0 2px", fontSize: "18px", letterSpacing: "-0.01em", fontWeight: "700", fontStretch: "110%" }}>
+          {m.first} {m.last ? m.last : <span className="ph">[Surname]</span>}
+        </h4>
+        <p style={{ margin: "0", fontFamily: "var(--sans)", fontSize: "14px", color: "#035063", fontWeight: "600" }}>{m.role}</p>
+        <p style={{ margin: "8px 0 0", fontSize: "15px", lineHeight: "1.5", color: "#4C5A5C" }}>{m.line}</p>
+        {m.linkedin ? <a href={m.linkedin} style={{ display: "inline-block", marginTop: "6px", fontSize: "14px" }}>LinkedIn</a> : null}
+      </div>
     </article>
   );
 }

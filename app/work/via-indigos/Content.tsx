@@ -24,19 +24,15 @@ export default function ViaIndigos() {
           <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
             <div style={{ padding: "24px 24px 24px 0" }}>
               <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>RFQs received</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em", color: "#035063" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em", color: "#035063" }}>400+</dd>
             </div>
             <div style={{ padding: "24px 24px 24px 0" }}>
-              <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Discovery calls booked</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}><span className="ph">[N]</span></dd>
+              <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Load time</dt>
+              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}>1.2s</dd>
             </div>
             <div style={{ padding: "24px 24px 24px 0" }}>
-              <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Mobile load time</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}><span className="ph">[1.4s]</span></dd>
-            </div>
-            <div style={{ padding: "24px 24px 24px 0" }}>
-              <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Full rebuild</dt>
-              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}>5–6 weeks</dd>
+              <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Built in</dt>
+              <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em" }}>45–50 days</dd>
             </div>
           </dl>
         </div>
@@ -73,9 +69,9 @@ export default function ViaIndigos() {
           </aside>
           <div style={{ flex: "3 1 600px", minWidth: "0", maxWidth: "720px" }}>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The problem</h2>
-            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}><span className="ph">[2–3 sentences in plain words: what VIA INDIGOS needed. For example, US procurement teams had to trust an overseas supplier they'd never met, and needed a fast way to send drawings and get a quote.]</span></p>
+            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}>VIA INDIGOS runs part programs for US buyers through 470+ audited partner facilities across 22 Indian manufacturing cities. Their buyers are procurement teams who need to trust a supplier they have never met, and who want to send a drawing and get a quote without a long email chain. The old WordPress site didn't explain the offer clearly, and its back end had become hard to manage.</p>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>What we built</h2>
-            <p style={{ margin: "0 0 16px", color: "#2F3E40" }}><span className="ph">[What you did and why those choices. Keep it concrete.]</span></p>
+            <p style={{ margin: "0 0 16px", color: "#2F3E40" }}>We rebuilt the front end and back end, cleaned up the database, and organised the site around the questions a US buyer asks before sending an RFQ: what can you make, how good is the quality, what will it cost landed, and how fast can I get a quote.</p>
             <ul style={{ margin: "0 0 40px", paddingLeft: "20px", color: "#2F3E40" }}>
               <li>A request-for-quote form with drawing upload and a downloadable RFQ checklist</li>
               <li>One page per process (casting, forging, CNC machining, molding and more) and per industry</li>
@@ -83,7 +79,7 @@ export default function ViaIndigos() {
               <li>Case studies, a supplier audit page and 1:1 call booking</li>
             </ul>
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The result</h2>
-            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}><span className="ph">[Numbers with a time frame and source, e.g. "In the first 3 months, the site brought in N RFQs from US buyers (form submissions)."]</span></p>
+            <p style={{ margin: "0 0 40px", color: "#2F3E40" }}>The new site has 38+ process and industry pages, and it has brought in more than 400 RFQs from buyers through its quote form. Pages load in about 1.2 seconds, and the full rebuild took 45 to 50 days from kickoff to launch.</p>
             <figure style={{ margin: "0", padding: "32px 0", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
               <blockquote style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>“We'd worked with other agencies before, and getting them to understand our brand always took a long time. Canasa got it almost immediately, and they were the quickest to respond of anyone we've used. Our requirements were not typical for a WordPress site, but they revamped the whole thing in five to six weeks. They cleaned up the database and handled everything on the back end and front end, so we didn't have to chase anything.”</blockquote>
               <figcaption style={{ marginTop: "16px", fontSize: "15px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>, Founder and CEO, VIA INDIGOS</figcaption>

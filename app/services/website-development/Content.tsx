@@ -113,15 +113,15 @@ export default function WebsiteDevelopment() {
             <dl style={{ margin: "0 0 24px", display: "grid", gridTemplateColumns: "repeat(3, minmax(0, 1fr))", gap: "16px" }}>
               <div>
                 <dt style={{ fontSize: "13px", color: "#A9C3C7" }}>RFQs received</dt>
-                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}><span className="ph">[+X%]</span></dd>
+                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}>400+</dd>
               </div>
               <div>
                 <dt style={{ fontSize: "13px", color: "#A9C3C7" }}>Load time</dt>
-                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}><span className="ph">[1.4s]</span></dd>
+                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}>1.2s</dd>
               </div>
               <div>
                 <dt style={{ fontSize: "13px", color: "#A9C3C7" }}>Built in</dt>
-                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}><span className="ph">[3 wks]</span></dd>
+                <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "600" }}>45–50 days</dd>
               </div>
             </dl>
             <Link href="/work/via-indigos" style={{ color: "#F2F5F4", fontWeight: "500" }}>Read the full case study</Link>

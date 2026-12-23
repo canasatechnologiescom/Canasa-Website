@@ -161,3 +161,36 @@ button:disabled { opacity: .7; cursor: wait !important; }
   .main-nav { gap: 16px !important; font-size: 15px !important; width: 100%; order: 3; }
   section[aria-labelledby="process-h"] ol li { padding: 20px 0 !important; border-right: 0 !important; border-top: 1px solid #2E6676; }
 }
+
+/* Register: scroll-driven 3D showcase (desktop, tall enough screens) */
+.reg-scroll.is-pinned .reg {
+  position: sticky; top: 0; height: 100vh; align-items: center;
+  padding: 28px 0; box-sizing: border-box;
+}
+.reg-scroll.is-pinned .reg__preview { position: static; }
+.reg-scroll.is-pinned .reg__btn { padding: 12px 14px; }
+.reg-scroll.is-pinned .reg__name { font-size: 17px; }
+.reg__count { margin: 14px 0 0; font-family: var(--sans); font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.reg__stage { perspective: 1600px; }
+.reg__laptop {
+  transform-style: preserve-3d;
+  transform: rotateX(calc(5deg + var(--t, 0) * 2deg)) rotateY(calc(var(--t, 0) * -9deg));
+  transition: transform .12s linear;
+  will-change: transform;
+}
+.reg__screens { position: absolute; inset: 0; }
+.reg__screens img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;
+  transition: transform .6s cubic-bezier(.2, .7, .2, 1), opacity .45s ease;
+}
+.reg__screens img.is-active { opacity: 1; transform: none; }
+.reg__screens img.is-before { opacity: 0; transform: translateY(-12%) scale(.97); }
+.reg__screens img.is-after { opacity: 0; transform: translateY(12%) scale(.97); }
+.reg__caption { animation: reg-cap .4s ease both; }
+@keyframes reg-cap { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .reg__laptop { transform: none !important; transition: none; }
+  .reg__screens img { transition: none; transform: none !important; }
+  .reg__caption { animation: none; }
+}

@@ -2,17 +2,21 @@
 
 type Props = {
   /** Desktop screenshot, 16:10 (e.g. 1440×900). */
-  src: string;
-  alt: string;
+  src?: string;
+  alt?: string;
   /** Lazy-load everything except the first card or two. */
   eager?: boolean;
+  /** Custom screen content (e.g. a stack of screenshots); replaces src/alt. */
+  screen?: React.ReactNode;
+  /** Class on the laptop body, for 3D transforms driven from outside. */
+  bodyClassName?: string;
 };
 
 /**
  * A laptop drawn in CSS around a desktop screenshot, on a soft studio backdrop.
  * Scales with its container, so it works in any grid column.
  */
-export default function LaptopMockup({ src, alt, eager = false }: Props) {
+export default function LaptopMockup({ src, alt, eager = false, screen, bodyClassName }: Props) {
   return (
     <div
       style={{
@@ -40,7 +44,7 @@ export default function LaptopMockup({ src, alt, eager = false }: Props) {
           filter: 'blur(6px)',
         }}
       />
-      <div style={{ position: 'relative', width: '100%' }}>
+      <div className={bodyClassName} style={{ position: 'relative', width: '100%' }}>
         {/* lid + bezel */}
         <div
           style={{
@@ -65,16 +69,18 @@ export default function LaptopMockup({ src, alt, eager = false }: Props) {
               background: '#41464C',
             }}
           />
-          <div style={{ aspectRatio: '16 / 10', overflow: 'hidden', borderRadius: 3, background: '#0E1012' }}>
+          <div style={{ position: 'relative', aspectRatio: '16 / 10', overflow: 'hidden', borderRadius: 3, background: '#0E1012' }}>
+            {screen ?? (
             <img
-              src={src}
-              alt={alt}
-              width={1440}
-              height={900}
-              loading={eager ? 'eager' : 'lazy'}
-              fetchPriority={eager ? 'high' : 'auto'}
-              style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
-            />
+                src={src}
+                alt={alt}
+                width={1440}
+                height={900}
+                loading={eager ? 'eager' : 'lazy'}
+                fetchPriority={eager ? 'high' : 'auto'}
+                style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
+              />
+            )}
           </div>
         </div>
         {/* base */}

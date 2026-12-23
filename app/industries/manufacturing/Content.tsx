@@ -26,11 +26,11 @@ export default function Manufacturing() {
           <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(2, minmax(0, 1fr))", gap: "16px" }}>
             <div>
               <dt style={{ fontSize: "13px", color: "#A9C3C7" }}>RFQs received</dt>
-              <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "700" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "700" }}>400+</dd>
             </div>
             <div>
               <dt style={{ fontSize: "13px", color: "#A9C3C7" }}>Process pages</dt>
-              <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "700" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "4px 0 0", fontSize: "26px", fontWeight: "700" }}>38+</dd>
             </div>
           </dl>
         </aside>
