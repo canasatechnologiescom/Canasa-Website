@@ -138,6 +138,7 @@ export default function WorkRegister() {
               </li>
             ))}
           </ul>
+          <p className="reg__swipe" aria-hidden="true">Swipe to see all {N} sites</p>
           {pinned ? (
             <p className="reg__count" aria-hidden="true">
               {String(active + 1).padStart(2, '0')} of {String(N).padStart(2, '0')}

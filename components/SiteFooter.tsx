@@ -6,8 +6,8 @@ const list = { margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDi
 
 export default function SiteFooter() {
   return (
-    <footer style={{ borderTop: '1px solid #BCC7C4' }}>
-      <div style={{ maxWidth: 1200, margin: '0 auto', padding: '56px 24px 32px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 32, fontSize: 15 }}>
+    <footer className="site-footer" style={{ borderTop: '1px solid #BCC7C4' }}>
+      <div className="site-footer__grid" style={{ maxWidth: 1200, margin: '0 auto', padding: '56px 24px 32px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 32, fontSize: 15 }}>
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/canasa-logo.svg" alt="Canasa Technologies" width={119} height={32} style={{ display: 'block', height: 32, width: 'auto', marginBottom: 16 }} />

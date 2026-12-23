@@ -5,7 +5,7 @@ import LiveSitePreview from '@/components/LiveSitePreview';
 export default function About() {
   return (
     <main>
-      <section aria-labelledby="h1" style={{ maxWidth: "1200px", margin: "0 auto", padding: "80px 24px 56px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
+      <section aria-labelledby="h1" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "80px 24px 56px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
         <div style={{ flex: "3 1 560px", minWidth: "0" }}>
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(36px, 4.6vw, 56px)", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>A web team that's still answering after launch day.</h1>
           <p style={{ margin: "28px 0 0", fontSize: "19px", color: "#2F3E40", maxWidth: "640px" }}>{"Canasa Technologies started in April 2023 and builds websites for small and mid-sized businesses in the US and UK."}</p>
@@ -17,8 +17,8 @@ export default function About() {
           <figcaption style={{ marginTop: "10px", fontSize: "14px", color: "#4C5A5C" }}>The delivery team at work in our New Delhi office.</figcaption>
         </figure>
       </section>
-      <section aria-label="Company facts" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 80px" }}>
-        <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
+      <section aria-label="Company facts" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 80px" }}>
+        <dl className="stats" style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Founded</dt>
             <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}>2023</dd>
@@ -38,7 +38,7 @@ export default function About() {
         </dl>
       </section>
       <section aria-labelledby="team-h" style={{ background: "#ECEFEA", borderTop: "1px solid #BCC7C4", borderBottom: "1px solid #BCC7C4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
           <h2 id="team-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>The people you'll work with</h2>
           <p style={{ margin: "0 0 40px", color: "#2F3E40", maxWidth: "620px" }}>Real names, real faces. The same people plan, build and look after your site.</p>
           <h3 style={{ margin: "0 0 12px", fontFamily: "var(--sans)", fontSize: "15px", fontWeight: "600", color: "#035063" }}>Leadership</h3>
@@ -51,7 +51,7 @@ export default function About() {
           </div>
         </div>
       </section>
-      <section aria-labelledby="how-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
+      <section aria-labelledby="how-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
         <h2 id="how-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 40px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>How we work</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", columnGap: "48px", borderTop: "1.5px solid #102A30" }}>
           <div style={{ padding: "24px 0", borderBottom: "1px solid #BCC7C4" }}>
@@ -72,7 +72,7 @@ export default function About() {
           </div>
         </div>
       </section>
-      <section aria-labelledby="sister-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 88px" }}>
+      <section aria-labelledby="sister-h" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 88px" }}>
         <div style={{ borderTop: "1.5px solid #102A30", paddingTop: "40px", display: "flex", flexWrap: "wrap", gap: "40px", alignItems: "center" }}>
           <div style={{ flex: "1 1 420px", minWidth: "0" }}>
             <p style={{ margin: "0 0 8px", fontFamily: "var(--sans)", fontSize: "14px", color: "#035063" }}>Sister company</p>
@@ -86,7 +86,7 @@ export default function About() {
         </div>
       </section>
       <section aria-label="Visit us" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "72px 24px", display: "flex", flexWrap: "wrap", gap: "32px", alignItems: "center", justifyContent: "space-between" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "72px 24px", display: "flex", flexWrap: "wrap", gap: "32px", alignItems: "center", justifyContent: "space-between" }}>
           <div>
             <p style={{ margin: "0 0 8px", fontSize: "28px", fontWeight: "600", letterSpacing: "-0.02em" }}>Talk to the people who'd build your site.</p>
             <p style={{ margin: "0", color: "#A9C3C7" }}>Calls available during US Eastern and UK business hours.</p>

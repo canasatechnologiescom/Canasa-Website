@@ -7,11 +7,11 @@ import EnquiryForm from '@/components/QuoteForm';
 export default function HomeContent() {
   return (
     <main>
-      <section aria-labelledby="hero-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "80px 24px 64px", display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "flex-start" }}>
+      <section aria-labelledby="hero-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "80px 24px 64px", display: "flex", flexWrap: "wrap", gap: "56px", alignItems: "flex-start" }}>
         <div style={{ flex: "1 1 560px", minWidth: "0" }}>
           <h1 id="hero-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(38px, 4.9vw, 64px)", lineHeight: "1.02", letterSpacing: "-0.02em", fontWeight: "700" }}>We build your website, then stay on to keep it running.</h1>
           <p style={{ margin: "28px 0 0", fontSize: "20px", color: "#2F3E40", maxWidth: "600px" }}>A senior web team for businesses in the US and UK, working on your hours. Most sites go live in 2 to 6 weeks, scoped and agreed in writing before we write a line of code. After launch, the same people handle updates, backups and fixes.</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "36px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/#work-h" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See our work</Link></div>
+          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "36px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/#work-h" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See our work</Link></div>
           <p style={{ margin: "24px 0 0", fontSize: "15px", color: "#4C5A5C" }}>{"Rated 4.3 on Clutch from 32 reviews, with 40+ projects delivered since 2023"}</p>
         </div>
         <aside aria-label="Latest project" style={{ flex: "1 1 400px", minWidth: "0", background: "#ECEFEA", border: "1px solid #BCC7C4" }}>
@@ -56,7 +56,7 @@ export default function HomeContent() {
           </ul>
         </div>
       </section>
-      <section aria-labelledby="services-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px 48px" }}>
+      <section aria-labelledby="services-h" className="sec-t" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px 48px" }}>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "16px", marginBottom: "40px" }}>
           <h2 id="services-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700", maxWidth: "640px" }}>Four things we do, each with a clear scope and timeline.</h2>
           <Link href="/services/website-development" style={{ fontWeight: "500" }}>All services</Link>
@@ -84,7 +84,7 @@ export default function HomeContent() {
           </article>
         </div>
       </section>
-      <section aria-labelledby="work-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px 96px" }}>
+      <section aria-labelledby="work-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px 96px" }}>
         <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-end", gap: "16px", marginBottom: "40px" }}>
           <div>
             <h2 id="work-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Sites we've built</h2>
@@ -95,7 +95,7 @@ export default function HomeContent() {
         <WorkRegister />
       </section>
       <section aria-labelledby="process-h" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px" }}>
           <h2 id="process-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>What working with us looks like</h2>
           <p style={{ margin: "0 0 48px", color: "#A9C3C7", maxWidth: "620px" }}>A typical five-week website project. You'll talk to the same two people from the first call to launch, on calls scheduled in your time zone.</p>
           <ol style={{ margin: "0", padding: "0", listStyle: "none", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "0", borderTop: "1px solid #2E6676" }}>
@@ -122,7 +122,7 @@ export default function HomeContent() {
           </ol>
         </div>
       </section>
-      <section id="industries" aria-labelledby="ind-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px" }}>
+      <section id="industries" aria-labelledby="ind-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px" }}>
         <h2 id="ind-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 40px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Industries we know</h2>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "0", borderTop: "1.5px solid #102A30" }}>
           <article style={{ padding: "24px 24px 24px 0", borderBottom: "1px solid #BCC7C4" }}>
@@ -144,16 +144,16 @@ export default function HomeContent() {
         </div>
       </section>
       <section aria-labelledby="quote-h" style={{ background: "#ECEFEA", borderTop: "1px solid #BCC7C4", borderBottom: "1px solid #BCC7C4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
           <h2 id="quote-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", position: "absolute", width: "1px", height: "1px", overflow: "hidden", clip: "rect(0 0 0 0)" }}>What clients say</h2>
           <img src="/team/mandeep-singh-via-indigos.webp" alt="Mandeep Singh, Founder and CEO of VIA INDIGOS" width={140} height={140} loading="lazy" style={{ flex: "0 0 140px", width: "140px", height: "140px", objectFit: "cover", display: "block" }} />
           <figure style={{ margin: "0", flex: "1 1 560px" }}>
-            <blockquote style={{ margin: "0", fontSize: "28px", lineHeight: "1.35", letterSpacing: "-0.01em", fontWeight: "500" }}>“We'd worked with other agencies before. Canasa were the quickest to respond, and they understood our brand straight away. Our WordPress site had a lot of unusual requirements, and they rebuilt the whole thing in about six weeks, from cleaning up the database to every detail on the front end.”</blockquote>
+            <blockquote className="quote" style={{ margin: "0", fontSize: "28px", lineHeight: "1.35", letterSpacing: "-0.01em", fontWeight: "500" }}>“We'd worked with other agencies before. Canasa were the quickest to respond, and they understood our brand straight away. Our WordPress site had a lot of unusual requirements, and they rebuilt the whole thing in about six weeks, from cleaning up the database to every detail on the front end.”</blockquote>
             <figcaption style={{ marginTop: "20px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>{", Founder and CEO, VIA INDIGOS. "}<a href="https://www.viaindigos.com">See the site</a></figcaption>
           </figure>
         </div>
       </section>
-      <section aria-labelledby="faq-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
+      <section aria-labelledby="faq-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <div style={{ flex: "1 1 320px" }}>
           <h2 id="faq-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 16px", fontSize: "40px", letterSpacing: "-0.02em", fontWeight: "700" }}>Questions people ask before hiring us</h2>
           <p style={{ margin: "0", color: "#2F3E40" }}>{"Something else? "}<Link href="/contact">Book a call</Link>{" or email "}<a href="mailto:info@canasatechnologies.com">info@canasatechnologies.com</a>.</p>
@@ -185,14 +185,14 @@ export default function HomeContent() {
           </details>
         </div>
       </section>
-      <section aria-labelledby="summary-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 72px" }}>
+      <section aria-labelledby="summary-h" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 72px" }}>
         <div style={{ borderTop: "1px solid #BCC7C4", paddingTop: "28px" }}>
           <h2 id="summary-h" className="sr-only">About Canasa Technologies</h2>
           <p style={{ margin: "0", maxWidth: "68ch", fontSize: "16px", color: "#4C5A5C" }}>Canasa Technologies is a web development company, founded in 2023, that builds business websites, eCommerce stores and custom web apps (React, Next.js, Angular, Node.js, MongoDB, SQL) for small and mid-sized companies in the United States and the United Kingdom. It also offers monthly website maintenance and integration work. Typical build time is 2 to 6 weeks. Work is done as fixed-scope projects or monthly retainers, with calls during US Eastern and UK business hours. Clients include healthcare, automotive, consumer goods and manufacturing businesses.</p>
         </div>
       </section>
       <section aria-labelledby="cta-h" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
           <div style={{ flex: "1 1 420px" }}>
             <h2 id="cta-h" style={{ fontStretch: "110%", fontFamily: "var(--sans)", margin: "0 0 20px", fontSize: "40px", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>Tell us what you need. You'll have a written proposal within 2 working days.</h2>
             <p style={{ margin: "0 0 32px", color: "#A9C3C7" }}>Or skip the form:</p>

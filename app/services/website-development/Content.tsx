@@ -11,11 +11,11 @@ export default function WebsiteDevelopment() {
           <li aria-current="page">Website development</li>
         </ol>
       </nav>
-      <section aria-labelledby="h1" style={{ maxWidth: "1200px", margin: "0 auto", padding: "48px 24px 56px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
+      <section aria-labelledby="h1" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "48px 24px 56px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <div style={{ flex: "2 1 600px", minWidth: "0" }}>
           <h1 id="h1" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", fontSize: "clamp(38px, 4.8vw, 60px)", lineHeight: "1.05", letterSpacing: "-0.02em", fontWeight: "700" }}>Website development for growing businesses, scoped up front and live in 2 to 4 weeks.</h1>
           <p style={{ margin: "24px 0 0", fontSize: "20px", color: "#2F3E40", maxWidth: "640px" }}>We design and build business websites that load quickly on a phone, show up on Google for what you sell, and turn visitors into calls and enquiries. You own the site and every login.</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See a recent project</Link></div>
+          <div className="cta-row" style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginTop: "32px" }}><Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a 30-minute call</Link><Link href="/work/via-indigos" style={{ border: "1.5px solid #102A30", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>See a recent project</Link></div>
         </div>
         <aside aria-label="At a glance" style={{ flex: "1 1 320px", background: "#ECEFEA", border: "1px solid #102A30", padding: "28px" }}>
           <h2 style={{ fontStretch: "118%", margin: "0 0 16px", fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500" }}>At a glance</h2>
@@ -43,14 +43,14 @@ export default function WebsiteDevelopment() {
           </dl>
         </aside>
       </section>
-      <section aria-labelledby="sum-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 72px" }}>
+      <section aria-labelledby="sum-h" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px 72px" }}>
         <div style={{ borderLeft: "0", borderTop: "1px solid #BCC7C4", paddingTop: "28px" }}>
           <h2 id="sum-h" className="sr-only">About this service</h2>
           <p style={{ margin: "0", maxWidth: "68ch", fontSize: "16px", color: "#4C5A5C" }}>Canasa Technologies builds business websites for small and mid-sized companies in the United States and the United Kingdom. A standard website (up to 8 pages, mobile-first, on-page SEO, analytics, lead forms and CRM hookup) takes 2 to 4 weeks and is delivered against a fixed scope agreed in writing. Sites are built on WordPress or as custom React/Next.js sites depending on how often you'll edit content. The client owns the domain, hosting and code.</p>
         </div>
       </section>
       <section aria-labelledby="inc-h" style={{ background: "#ECEFEA", borderTop: "1px solid #BCC7C4", borderBottom: "1px solid #BCC7C4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
           <h2 id="inc-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 40px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>What's included in every website</h2>
           <ul style={{ margin: "0", padding: "0", listStyle: "none", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))", columnGap: "48px", borderTop: "1.5px solid #102A30" }}>
             <li style={{ display: "flex", gap: "16px", padding: "18px 0", borderBottom: "1px solid #BCC7C4" }}><span style={{ fontFamily: "var(--sans)", color: "#035063" }}>✓</span><span><strong>Design for your customers.</strong>{" Layouts made around your real content, not a template. Two rounds of changes."}</span></li>
@@ -62,11 +62,11 @@ export default function WebsiteDevelopment() {
           </ul>
         </div>
       </section>
-      <section aria-labelledby="price-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
+      <section aria-labelledby="price-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px" }}>
         <h2 id="price-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "36px", letterSpacing: "-0.02em", fontWeight: "700" }}>Ways to work with us</h2>
         <p style={{ margin: "0 0 40px", color: "#2F3E40", maxWidth: "620px" }}>Every engagement starts with a short call and a written proposal. The scope is fixed before work begins.</p>
         <div style={{ overflowX: "auto" }}>
-          <table style={{ width: "100%", minWidth: "720px", borderCollapse: "collapse", fontSize: "16px" }}>
+          <table className="rtable" style={{ width: "100%", minWidth: "720px", borderCollapse: "collapse", fontSize: "16px" }}>
             <thead>
               <tr style={{ borderBottom: "1.5px solid #102A30", textAlign: "left" }}>
                 <th scope="col" style={{ padding: "14px 16px 14px 0", fontWeight: "500", color: "#4C5A5C" }}>Package</th>
@@ -78,32 +78,32 @@ export default function WebsiteDevelopment() {
             </thead>
             <tbody>
               <tr style={{ borderBottom: "1px solid #BCC7C4" }}>
-                <th scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>Starter</th>
-                <td style={{ padding: "20px 16px", color: "#2F3E40" }}>A practice, store or consultancy that needs a credible presence</td>
-                <td style={{ padding: "20px 16px" }}>Up to 5</td>
-                <td style={{ padding: "20px 16px" }}>2 weeks</td>
-                <td style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed project</td>
+                <th data-label="Package" scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>Starter</th>
+                <td data-label="Good for" style={{ padding: "20px 16px", color: "#2F3E40" }}>A practice, store or consultancy that needs a credible presence</td>
+                <td data-label="Pages" style={{ padding: "20px 16px" }}>Up to 5</td>
+                <td data-label="Timeline" style={{ padding: "20px 16px" }}>2 weeks</td>
+                <td data-label="Billing" style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed project</td>
               </tr>
               <tr style={{ borderBottom: "1px solid #BCC7C4", background: "#ECEFEA" }}>
-                <th scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>{"Business "}<span style={{ fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500", color: "#035063", marginLeft: "8px" }}>Most chosen</span></th>
-                <td style={{ padding: "20px 16px", color: "#2F3E40" }}>A company with several services, locations or a sales team</td>
-                <td style={{ padding: "20px 16px" }}>Up to 12</td>
-                <td style={{ padding: "20px 16px" }}>3–4 weeks</td>
-                <td style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed project</td>
+                <th data-label="Package" scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>{"Business "}<span style={{ fontFamily: "var(--sans)", fontSize: "14px", fontWeight: "500", color: "#035063", marginLeft: "8px" }}>Most chosen</span></th>
+                <td data-label="Good for" style={{ padding: "20px 16px", color: "#2F3E40" }}>A company with several services, locations or a sales team</td>
+                <td data-label="Pages" style={{ padding: "20px 16px" }}>Up to 12</td>
+                <td data-label="Timeline" style={{ padding: "20px 16px" }}>3–4 weeks</td>
+                <td data-label="Billing" style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed project</td>
               </tr>
               <tr style={{ borderBottom: "1px solid #BCC7C4" }}>
-                <th scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>Custom</th>
-                <td style={{ padding: "20px 16px", color: "#2F3E40" }}>Portals, bookings, dealer logins, integrations</td>
-                <td style={{ padding: "20px 16px" }}>Scoped</td>
-                <td style={{ padding: "20px 16px" }}>4–6 weeks</td>
-                <td style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed or monthly</td>
+                <th data-label="Package" scope="row" style={{ padding: "20px 16px 20px 0", textAlign: "left", fontSize: "19px" }}>Custom</th>
+                <td data-label="Good for" style={{ padding: "20px 16px", color: "#2F3E40" }}>Portals, bookings, dealer logins, integrations</td>
+                <td data-label="Pages" style={{ padding: "20px 16px" }}>Scoped</td>
+                <td data-label="Timeline" style={{ padding: "20px 16px" }}>4–6 weeks</td>
+                <td data-label="Billing" style={{ padding: "20px 0 20px 16px", fontWeight: "600" }}>Fixed or monthly</td>
               </tr>
             </tbody>
           </table>
         </div>
       </section>
       <section aria-labelledby="proof-h" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "center" }}>
           <div style={{ flex: "1 1 440px", aspectRatio: "16 / 10", background: "#2A2D32", display: "flex", alignItems: "center", justifyContent: "center" }}>
             <img src="/images/via-indigos.webp" alt="VIA INDIGOS home page: contract manufacturing for US buyers, with Send your RFQ and Book a call buttons" style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "top", display: "block" }} />
           </div>
@@ -128,11 +128,11 @@ export default function WebsiteDevelopment() {
           </div>
         </div>
       </section>
-      <section aria-labelledby="stack-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px 40px", display: "flex", flexWrap: "wrap", gap: "32px" }}>
+      <section aria-labelledby="stack-h" className="sec-t" style={{ maxWidth: "1200px", margin: "0 auto", padding: "88px 24px 40px", display: "flex", flexWrap: "wrap", gap: "32px" }}>
         <h2 id="stack-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", flex: "1 1 280px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>What we build with</h2>
         <p style={{ margin: "0", flex: "2 1 600px", color: "#2F3E40" }}>WordPress (with Elementor, and WooCommerce for stores) for most business sites, since your team can edit it without us. Shopify for stores that want a hosted platform. Wix when you want the simplest possible editor. Custom JavaScript (React, Next.js, Node.js) for tools like calculators, portals and quote systems. We'll tell you which fits and why in your proposal.</p>
       </section>
-      <section aria-labelledby="faq-h" style={{ maxWidth: "1200px", margin: "0 auto", padding: "48px 24px 96px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
+      <section aria-labelledby="faq-h" className="sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "48px 24px 96px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
         <h2 id="faq-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0", flex: "1 1 280px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>Website development FAQs</h2>
         <div style={{ flex: "2 1 600px", borderTop: "1.5px solid #102A30" }}>
           <details open style={{ borderBottom: "1px solid #BCC7C4", padding: "20px 0" }}>
@@ -154,7 +154,7 @@ export default function WebsiteDevelopment() {
         </div>
       </section>
       <section aria-label="Get a quote" style={{ borderTop: "1px solid #BCC7C4", background: "#ECEFEA" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "56px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "56px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ margin: "0", fontSize: "28px", fontWeight: "600", letterSpacing: "-0.02em", maxWidth: "640px" }}>Get a written proposal for your website within 2 working days.</p>
           <Link href="/contact" style={{ background: "#035063", color: "#FFFFFF", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
         </div>

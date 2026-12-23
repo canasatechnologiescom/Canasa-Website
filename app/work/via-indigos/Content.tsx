@@ -21,7 +21,7 @@ export default function ViaIndigos() {
           </p>
         </header>
         <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 24px" }}>
-          <dl style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
+          <dl className="stats" style={{ margin: "0", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
             <div style={{ padding: "24px 24px 24px 0" }}>
               <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>RFQs received</dt>
               <dd style={{ margin: "6px 0 0", fontSize: "40px", fontWeight: "600", letterSpacing: "-0.02em", color: "#035063" }}>400+</dd>
@@ -42,7 +42,7 @@ export default function ViaIndigos() {
           </div>
           <figcaption style={{ marginTop: "10px", fontSize: "14px", color: "#4C5A5C" }}>The RFQ form lets buyers upload drawings and book a call in one step.</figcaption>
         </figure>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px 88px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px 88px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
           <aside aria-label="Project facts" style={{ flex: "1 1 260px", alignSelf: "flex-start" }}>
             <dl style={{ margin: "0", display: "grid", gap: "18px", fontSize: "15px" }}>
               <div>
@@ -81,20 +81,20 @@ export default function ViaIndigos() {
             <h2 style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 12px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>The result</h2>
             <p style={{ margin: "0 0 40px", color: "#2F3E40" }}>The new site has 38+ process and industry pages, and it has brought in more than 400 RFQs from buyers through its quote form. Pages load in about 1.2 seconds, and the full rebuild took 45 to 50 days from kickoff to launch.</p>
             <figure style={{ margin: "0", padding: "32px 0", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
-              <blockquote style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>“We'd worked with other agencies before, and getting them to understand our brand always took a long time. Canasa got it almost immediately, and they were the quickest to respond of anyone we've used. Our requirements were not typical for a WordPress site, but they revamped the whole thing in five to six weeks. They cleaned up the database and handled everything on the back end and front end, so we didn't have to chase anything.”</blockquote>
+              <blockquote className="quote" style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>“We'd worked with other agencies before, and getting them to understand our brand always took a long time. Canasa got it almost immediately, and they were the quickest to respond of anyone we've used. Our requirements were not typical for a WordPress site, but they revamped the whole thing in five to six weeks. They cleaned up the database and handled everything on the back end and front end, so we didn't have to chase anything.”</blockquote>
               <figcaption style={{ marginTop: "16px", fontSize: "15px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>, Founder and CEO, VIA INDIGOS</figcaption>
             </figure>
           </div>
         </div>
       </article>
       <section aria-labelledby="more-h" style={{ background: "#ECEFEA", borderTop: "1px solid #BCC7C4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "72px 24px" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "72px 24px" }}>
           <h2 id="more-h" style={{ fontStretch: "118%", fontFamily: "var(--sans)", margin: "0 0 32px", fontSize: "28px", letterSpacing: "-0.02em", fontWeight: "700" }}>More work</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: "32px" }}><Link href="/work/wankel-green-genie" style={{ textDecoration: "none", display: "flex", flexDirection: "column", gap: "8px", borderTop: "2px solid #102A30", paddingTop: "16px" }}><span style={{ fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>Industrial energy, calculator tool</span><span style={{ fontSize: "20px", fontWeight: "600", fontStretch: "112%" }}>Wankel Energy Systems: the Green Genie savings calculator</span></Link><Link href="/#work-h" style={{ textDecoration: "none", display: "flex", flexDirection: "column", gap: "8px", borderTop: "2px solid #102A30", paddingTop: "16px" }}><span style={{ fontFamily: "var(--sans)", fontSize: "14px", color: "#4C5A5C" }}>Nine live sites</span><span style={{ fontSize: "20px", fontWeight: "600", fontStretch: "112%" }}>See everything we have built</span></Link></div>
         </div>
       </section>
       <section aria-label="Get a quote" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
+        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "64px 24px", display: "flex", flexWrap: "wrap", gap: "24px", alignItems: "center", justifyContent: "space-between" }}>
           <p style={{ margin: "0", fontSize: "30px", fontWeight: "600", letterSpacing: "-0.02em", maxWidth: "680px" }}>Want a site that brings in work like this? Get a written proposal in 2 working days.</p>
           <Link href="/contact" style={{ background: "#FFFFFF", color: "#023B49", textDecoration: "none", fontWeight: "500", padding: "16px 26px", minHeight: "44px", boxSizing: "border-box", display: "inline-flex", alignItems: "center" }}>Book a call</Link>
         </div>

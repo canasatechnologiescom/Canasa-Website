@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import { WHATSAPP_URL, EMAIL } from '@/lib/site';
 
 const NAV = [
@@ -16,11 +17,25 @@ export default function SiteHeader() {
   const pathname = usePathname() || '/';
   const isHome = pathname === '/';
   const isContact = pathname.startsWith('/contact');
+  const [open, setOpen] = useState(false);
+
+  // Close the phone menu on navigation, and with Escape.
+  useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false);
+    document.addEventListener('keydown', onKey);
+    document.documentElement.classList.add('menu-open');
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.documentElement.classList.remove('menu-open');
+    };
+  }, [open]);
 
   return (
     <>
       {isHome && (
-        <div style={{ borderBottom: '1px solid #BCC7C4', background: '#ECEFEA' }}>
+        <div className="util-bar" style={{ borderBottom: '1px solid #BCC7C4', background: '#ECEFEA' }}>
           <div style={{ maxWidth: 1200, margin: '0 auto', padding: '8px 24px', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: 8, fontFamily: "var(--sans)", fontSize: 13, color: '#4C5A5C' }}>
             <span>Working hours that overlap with New York and London</span>
             <span style={{ display: 'flex', flexWrap: 'wrap', gap: 20 }}>
@@ -30,34 +45,55 @@ export default function SiteHeader() {
           </div>
         </div>
       )}
-      <header style={{ borderBottom: '1px solid #BCC7C4', background: isHome ? '#FFFFFF' : '#ECEFEA' }}>
-        <div style={{ maxWidth: 1200, margin: '0 auto', padding: '18px 24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 16 }}>
-          <Link href="/" aria-label="Canasa Technologies home" style={{ display: 'flex', alignItems: 'center' }}>
+      <header className={`site-header${open ? ' is-open' : ''}`} style={{ background: isHome ? '#FFFFFF' : '#ECEFEA' }}>
+        <div className="site-header__bar">
+          <Link href="/" aria-label="Canasa Technologies home" className="site-header__logo">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/canasa-logo.svg" alt="Canasa Technologies" width={134} height={36} style={{ display: 'block', height: 36, width: 'auto' }} />
+            <img src="/canasa-logo.svg" alt="Canasa Technologies" width={134} height={36} />
           </Link>
-          <nav aria-label="Main" className="main-nav" style={{ display: "flex", flexWrap: "wrap", gap: 28, fontSize: 15, fontWeight: 500 }}>
+          <nav aria-label="Main" className="main-nav">
             {NAV.map((item) => {
               const active = pathname.startsWith(item.match);
               return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  aria-current={active ? 'page' : undefined}
-                  style={active ? { textDecoration: 'underline', textUnderlineOffset: 6 } : { textDecoration: 'none' }}
-                >
+                <Link key={item.href} href={item.href} aria-current={active ? 'page' : undefined} className={active ? 'is-active' : undefined}>
                   {item.label}
                 </Link>
               );
             })}
           </nav>
           {isContact ? (
-            <a href={`mailto:${EMAIL}`} style={{ fontFamily: "var(--sans)", fontSize: 14 }}>{EMAIL}</a>
+            <a href={`mailto:${EMAIL}`} className="site-header__cta-text">{EMAIL}</a>
           ) : (
-            <Link href="/contact" style={{ background: '#035063', color: '#FFFFFF', textDecoration: 'none', fontWeight: 500, fontSize: 15, padding: '12px 20px', minHeight: 44, boxSizing: 'border-box', display: 'inline-flex', alignItems: 'center' }}>
-              Book a call
-            </Link>
+            <Link href="/contact" className="site-header__cta">Book a call</Link>
           )}
+          <button
+            type="button"
+            className="menu-btn"
+            aria-expanded={open}
+            aria-controls="phone-menu"
+            onClick={() => setOpen((v) => !v)}
+          >
+            <span className="menu-btn__icon" aria-hidden="true"><i /><i /></span>
+            {open ? 'Close' : 'Menu'}
+          </button>
+        </div>
+        <div id="phone-menu" className="phone-menu" hidden={!open}>
+          <nav aria-label="Main (phone)">
+            {NAV.map((item) => {
+              const active = pathname.startsWith(item.match);
+              return (
+                <Link key={item.href} href={item.href} aria-current={active ? 'page' : undefined} onClick={() => setOpen(false)}>
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+          <div className="phone-menu__actions">
+            <Link href="/contact" className="phone-menu__primary" onClick={() => setOpen(false)}>Book a call</Link>
+            <a href={WHATSAPP_URL} className="phone-menu__secondary">Chat on WhatsApp</a>
+            <a href={`mailto:${EMAIL}`} className="phone-menu__email">{EMAIL}</a>
+          </div>
+          <p className="phone-menu__note">Working hours that overlap with New York and London.</p>
         </div>
       </header>
     </>
