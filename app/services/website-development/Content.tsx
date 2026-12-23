@@ -38,7 +38,7 @@ export default function WebsiteDevelopment() {
             </div>
             <div style={{ display: "flex", justifyContent: "space-between", gap: "12px" }}>
               <dt style={{ color: "#4C5A5C" }}>Sites delivered</dt>
-              <dd style={{ margin: "0", fontWeight: "600" }}><span className="ph">[N]</span></dd>
+              <dd style={{ margin: "0", fontWeight: "600" }}>40+</dd>
             </div>
           </dl>
         </aside>

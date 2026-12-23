@@ -17,6 +17,7 @@ const FACTS = `## Key facts
 - Pricing model: written fixed-scope proposal within 2 working days of the first call; ongoing work on a monthly retainer
 - Ownership: the client owns the domain, hosting account and code; all logins handed over at launch
 - Aftercare: 30 days of free fixes, then an optional monthly maintenance plan (updates, daily backups, uptime and security monitoring, small edits)
+- Track record: 40+ projects delivered since 2023; rated 4.3 out of 5 on Clutch from 32 reviews
 - Founded: April 2023, New Delhi, India
 - Contact: ${EMAIL}, WhatsApp ${PHONE}, ${u('/contact')}`;
 

@@ -19,7 +19,7 @@ export default function About() {
           </div>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Projects delivered</dt>
-            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}><span className="ph">[N]</span></dd>
+            <dd style={{ margin: "6px 0 0", fontSize: "32px", fontWeight: "600" }}>40+</dd>
           </div>
           <div style={{ padding: "24px 24px 24px 0" }}>
             <dt style={{ fontSize: "14px", color: "#4C5A5C" }}>Clients on maintenance</dt>
