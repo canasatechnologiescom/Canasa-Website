@@ -22,11 +22,11 @@ export const ADDRESS = {
 
 export const TEAM = [
   { name: 'Kanav Bansal', jobTitle: 'Founder & Lead Project Manager' },
-  { name: 'Sumant Bansal', jobTitle: 'Co-Founder & Project Manager' },
+  { name: 'Sumant Bansal', jobTitle: 'Co-Founder & Business Consultant' },
   { name: 'Naman Chaudhary', jobTitle: 'Lead Technology Consultant' },
-  { name: 'Preetika', jobTitle: 'Senior Technical Executive' },
   { name: 'Yashika', jobTitle: 'Full-Stack Developer' },
   { name: 'Yeshu Sehgal', jobTitle: 'Technical Executive' },
+  { name: 'Raj Kashyap', jobTitle: 'Technical Executive' },
 ];
 
 const SERVICES = [

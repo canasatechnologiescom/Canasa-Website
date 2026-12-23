@@ -103,14 +103,14 @@ type Member = { first: string; last?: string; role: string; line: string; photo?
 // Ordered by seniority. Photos live in public/team/ (square, 800×800). Add a LinkedIn URL to show the link; leave `last` empty to show a [Surname] placeholder.
 const LEADERSHIP: Member[] = [
   { first: 'Kanav', last: 'Bansal', photo: '/team/kanav-bansal.jpg', role: 'Founder & Lead Project Manager', line: 'Sets company direction, owns client relationships and signs off scope, timelines and delivery.' },
-  { first: 'Sumant', last: 'Bansal', photo: '/team/sumant-bansal.jpg?v=2', role: 'Co-Founder & Project Manager', line: 'Runs day-to-day delivery: plans sprints, tracks progress and sends the Friday update.' },
+  { first: 'Sumant', last: 'Bansal', photo: '/team/sumant-bansal.jpg?v=2', role: 'Co-Founder & Business Consultant', line: 'Leads new business: talks to prospective clients, scopes their projects and writes the proposals.' },
   { first: 'Naman', last: 'Chaudhary', photo: '/team/naman-chaudhary.jpg', role: 'Lead Technology Consultant', line: 'Leads technical architecture, chooses the stack and reviews every build before launch.' },
 ];
 
 const DELIVERY: Member[] = [
-  { first: 'Preetika', photo: '/team/preetika.jpg', role: 'Senior Technical Executive', line: 'Coordinates technical tasks across projects and handles post-launch support and maintenance.' },
   { first: 'Yashika', photo: '/team/yashika.jpg', role: 'Full-Stack Developer', line: 'Builds front ends and back ends: pages, APIs, databases and integrations.' },
   { first: 'Yeshu', last: 'Sehgal', photo: '/team/yeshu-sehgal.jpg', role: 'Technical Executive', line: 'Handles site updates, content changes, testing and day-to-day technical requests.' },
+  { first: 'Raj', last: 'Kashyap', role: 'Technical Executive', line: 'Looks after sites after launch: support requests, fixes, updates and routine maintenance.' },
 ];
 
 function TeamCard({ member: m }: { member: Member }) {
@@ -121,7 +121,7 @@ function TeamCard({ member: m }: { member: Member }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={m.photo} alt={`${name}, ${m.role}`} width={208} height={208} loading="lazy" style={{ display: "block", width: "104px", height: "104px", objectFit: "cover", objectPosition: "center 30%", background: "#E2E7E3" }} />
       ) : (
-        <div style={{ width: "104px", height: "104px", background: "#E2E7E3", display: "flex", alignItems: "center", justifyContent: "center" }}><span className="ph">[Photo]</span></div>
+        <div aria-hidden="true" style={{ width: "104px", height: "104px", background: "#E2E7E3", color: "#035063", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--sans)", fontSize: "30px", fontWeight: "700", fontStretch: "118%" }}>{m.first[0]}{m.last ? m.last[0] : ""}</div>
       )}
       <div style={{ minWidth: 0 }}>
         <h4 style={{ fontFamily: "var(--sans)", margin: "0 0 2px", fontSize: "18px", letterSpacing: "-0.01em", fontWeight: "700", fontStretch: "110%" }}>
