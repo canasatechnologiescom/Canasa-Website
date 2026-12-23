@@ -197,7 +197,7 @@ export default function HomeContent() {
             <h2 id="cta-h" style={{ fontStretch: "110%", fontFamily: "var(--sans)", margin: "0 0 20px", fontSize: "40px", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>Tell us what you need. You'll have a written proposal within 2 working days.</h2>
             <p style={{ margin: "0 0 32px", color: "#A9C3C7" }}>Or skip the form:</p>
             <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:info@canasatechnologies.com" style={{ color: "#F2F5F4" }}>info@canasatechnologies.com</a></p>
-            <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project" style={{ color: "#F2F5F4" }}>Chat with us on WhatsApp</a></p>
+            <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hello%20Canasa%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20website%20project%20for%20my%20business.%20Could%20you%20please%20share%20the%20next%20steps%20and%20a%20suitable%20time%20for%20a%20call%3F%20Thank%20you." style={{ color: "#F2F5F4" }}>Chat with us on WhatsApp</a></p>
           </div>
           <EnquiryForm />
         </div>

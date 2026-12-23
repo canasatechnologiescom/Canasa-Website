@@ -1,27 +1,10 @@
 'use client';
 
-import { usePathname } from 'next/navigation';
-import { WHATSAPP_NUMBER } from '@/lib/site';
-
-const PAGE_NAMES: Record<string, string> = {
-  '/': 'home page',
-  '/services/website-development': 'website development page',
-  '/industries/manufacturing': 'manufacturing page',
-  '/about': 'about page',
-  '/contact': 'contact page',
-  '/work/via-indigos': 'VIA INDIGOS case study',
-  '/work/wankel-green-genie': 'Green Genie case study',
-};
+import { WHATSAPP_URL } from '@/lib/site';
 
 /** Floating WhatsApp button shown on every page. */
 export default function WhatsAppFloat() {
-  const pathname = usePathname() || '/';
-  const page = PAGE_NAMES[pathname];
-  const text =
-    "Hi Canasa Technologies, I'd like to enquire about a website project." +
-    (page ? ` (I found you on your ${page}.)` : '') +
-    ' Could you share the next steps?';
-  const href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+  const href = WHATSAPP_URL;
 
   return (
     <a

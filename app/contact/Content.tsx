@@ -10,7 +10,7 @@ export default function Contact() {
         <dl style={{ margin: "0", borderTop: "1.5px solid #102A30" }}>
           <div style={{ padding: "18px 0", borderBottom: "1px solid #BCC7C4", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px" }}>
             <dt style={{ color: "#4C5A5C" }}>WhatsApp</dt>
-            <dd style={{ margin: "0", fontWeight: "600" }}><a href="https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project">Start a chat</a></dd>
+            <dd style={{ margin: "0", fontWeight: "600" }}><a href="https://wa.me/919654907678?text=Hello%20Canasa%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20website%20project%20for%20my%20business.%20Could%20you%20please%20share%20the%20next%20steps%20and%20a%20suitable%20time%20for%20a%20call%3F%20Thank%20you.">Start a chat</a></dd>
           </div>
           <div style={{ padding: "18px 0", borderBottom: "1px solid #BCC7C4", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "8px" }}>
             <dt style={{ color: "#4C5A5C" }}>Email</dt>

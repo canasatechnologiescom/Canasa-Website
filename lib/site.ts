@@ -1,7 +1,8 @@
 export const EMAIL = 'info@canasatechnologies.com';
 export const WHATSAPP_NUMBER = '919654907678';
-export const WHATSAPP_URL =
-  'https://wa.me/919654907678?text=Hi%20Canasa%2C%20I%27d%20like%20to%20talk%20about%20a%20website%20project';
+export const WHATSAPP_MESSAGE =
+  'Hello Canasa Technologies, I would like to discuss a website project for my business. Could you please share the next steps and a suitable time for a call? Thank you.';
+export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.canasatechnologies.com';
 
 export const SOCIAL = [
