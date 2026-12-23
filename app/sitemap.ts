@@ -1,8 +1,27 @@
 import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/site';
+import { PROJECTS } from '@/lib/projects';
 
-const routes = ['', '/services/website-development', '/industries/manufacturing', '/about', '/contact', '/work/via-indigos', '/work/wankel-green-genie'];
+// Update this date when page content changes meaningfully.
+const UPDATED = new Date('2026-12-23');
+
+const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
+  { path: '', priority: 1, changeFrequency: 'weekly' },
+  { path: '/services/website-development', priority: 0.9, changeFrequency: 'monthly' },
+  { path: '/industries/manufacturing', priority: 0.8, changeFrequency: 'monthly' },
+  { path: '/contact', priority: 0.8, changeFrequency: 'yearly' },
+  { path: '/about', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/work/wankel-green-genie', priority: 0.7, changeFrequency: 'yearly' },
+  { path: '/work/via-indigos', priority: 0.7, changeFrequency: 'yearly' },
+  { path: '/llms.txt', priority: 0.3, changeFrequency: 'monthly' },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return routes.map((r) => ({ url: `${SITE_URL}${r}`, lastModified: new Date() }));
+  return routes.map((r) => ({
+    url: `${SITE_URL}${r.path}`,
+    lastModified: UPDATED,
+    changeFrequency: r.changeFrequency,
+    priority: r.priority,
+    ...(r.path === '' ? { images: PROJECTS.map((p) => `${SITE_URL}${p.image}`) } : {}),
+  }));
 }

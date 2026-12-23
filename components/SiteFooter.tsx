@@ -1,17 +1,17 @@
 import Link from 'next/link';
 import { EMAIL, WHATSAPP_URL, SOCIAL } from '@/lib/site';
 
-const label = { margin: '0 0 12px', fontFamily: "'IBM Plex Mono', monospace", fontSize: 13, color: '#5F646B' } as const;
+const label = { margin: '0 0 12px', fontFamily: "var(--sans)", fontSize: 13, color: '#4C5A5C' } as const;
 const list = { margin: 0, padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 8 } as const;
 
 export default function SiteFooter() {
   return (
-    <footer style={{ borderTop: '1px solid #D5DEDC' }}>
+    <footer style={{ borderTop: '1px solid #BCC7C4' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto', padding: '56px 24px 32px', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 32, fontSize: 15 }}>
         <div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/canasa-logo.svg" alt="Canasa Technologies" width={119} height={32} style={{ display: 'block', height: 32, width: 'auto', marginBottom: 16 }} />
-          <p style={{ margin: 0, color: '#3B3F45' }}>
+          <p style={{ margin: 0, color: '#2F3E40' }}>
             Web development for US and UK businesses.
             <br />
             <a href={WHATSAPP_URL}>Chat on WhatsApp</a>
@@ -47,7 +47,7 @@ export default function SiteFooter() {
           </ul>
         </nav>
       </div>
-      <div style={{ maxWidth: 1200, margin: '0 auto', padding: '20px 24px 40px', borderTop: '1px solid #D5DEDC', fontSize: 13, color: '#5F646B', fontFamily: "'IBM Plex Mono', monospace" }}>
+      <div style={{ maxWidth: 1200, margin: '0 auto', padding: '20px 24px 40px', borderTop: '1px solid #BCC7C4', fontSize: 13, color: '#4C5A5C', fontFamily: "var(--sans)" }}>
         © {new Date().getFullYear()} Canasa Technologies
       </div>
     </footer>

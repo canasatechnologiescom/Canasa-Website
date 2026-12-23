@@ -18,9 +18,8 @@ export default function LaptopMockup({ src, alt, eager = false }: Props) {
       style={{
         position: 'relative',
         aspectRatio: '4 / 3',
-        borderRadius: 4,
         overflow: 'hidden',
-        background: 'radial-gradient(120% 90% at 50% 0%, #F7FAF9 0%, #E6EFED 60%, #D9E6E3 100%)',
+        background: '#E4E9E5',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
@@ -73,6 +72,7 @@ export default function LaptopMockup({ src, alt, eager = false }: Props) {
               width={1440}
               height={900}
               loading={eager ? 'eager' : 'lazy'}
+              fetchPriority={eager ? 'high' : 'auto'}
               style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'top' }}
             />
           </div>
