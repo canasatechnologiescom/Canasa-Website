@@ -60,11 +60,20 @@ button:disabled { opacity: .7; cursor: wait !important; }
 :focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
 
 /* Floating WhatsApp button */
-.wa-float {
+.wa-wrap {
   position: fixed;
   right: 20px;
-  bottom: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom));
   z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  pointer-events: none;
+}
+.wa-wrap > * { pointer-events: auto; }
+.wa-float {
+  position: relative;
+  flex: 0 0 auto;
   width: 60px;
   height: 60px;
   border-radius: 50%;
@@ -87,25 +96,6 @@ button:disabled { opacity: .7; cursor: wait !important; }
   border: 2px solid #25D366;
   animation: wa-ring 2.4s ease-out 1.4s infinite;
 }
-.wa-float__label {
-  position: absolute;
-  right: 72px;
-  white-space: nowrap;
-  background: #1F2328;
-  color: #FFFFFF;
-  font-size: 14px;
-  font-weight: 500;
-  padding: 8px 12px;
-  border-radius: 6px;
-  box-shadow: 0 6px 16px -6px rgba(0, 0, 0, 0.4);
-  opacity: 0;
-  transform: translateX(6px);
-  transition: opacity 0.2s ease, transform 0.2s ease;
-  pointer-events: none;
-}
-.wa-float:hover .wa-float__label,
-.wa-float:focus-visible .wa-float__label { opacity: 1; transform: translateX(0); }
-
 @keyframes wa-pop { from { transform: scale(0); opacity: 0; } to { transform: scale(1); opacity: 1; } }
 @keyframes wa-ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.7); opacity: 0; } }
 @keyframes wa-nudge {
@@ -115,15 +105,57 @@ button:disabled { opacity: .7; cursor: wait !important; }
   94% { transform: rotate(-8deg); }
   96% { transform: rotate(6deg); }
 }
+
+/* Speech bubble that slides out of the button */
+.wa-bubble {
+  position: relative; display: flex; align-items: center;
+  background: #FFFFFF; color: var(--ink); border: 1px solid var(--rule); border-left: 3px solid #25D366;
+  box-shadow: 0 12px 28px -10px rgba(16, 42, 48, 0.35);
+  max-width: min(300px, calc(100vw - 112px));
+  opacity: 0; visibility: hidden; transform: translateX(14px) scale(0.96); transform-origin: right center;
+  transition: opacity .28s ease, transform .38s cubic-bezier(.2, .8, .2, 1), visibility 0s linear .38s;
+}
+.wa-bubble::after {
+  content: ""; position: absolute; right: -7px; top: 50%; width: 12px; height: 12px; margin-top: -6px;
+  background: #FFFFFF; border-top: 1px solid var(--rule); border-right: 1px solid var(--rule); transform: rotate(45deg);
+}
+.wa-wrap.has-bubble .wa-bubble {
+  opacity: 1; visibility: visible; transform: none;
+  transition: opacity .28s ease, transform .38s cubic-bezier(.2, .8, .2, 1), visibility 0s;
+}
+.wa-bubble__text {
+  display: grid; gap: 2px; padding: 11px 6px 11px 14px; text-decoration: none; color: inherit;
+  font-family: var(--sans); line-height: 1.3;
+}
+.wa-bubble__text strong { font-size: 15px; font-weight: 600; }
+.wa-bubble__text span { font-size: 14px; color: var(--petrol); text-decoration: underline; text-underline-offset: 3px; }
+.wa-bubble__text:hover span { color: var(--petrol-deep); }
+.wa-bubble__close {
+  align-self: flex-start; display: inline-flex; align-items: center; justify-content: center;
+  width: 32px; height: 32px; margin: 2px 2px 0 0; padding: 0; border: 0; background: transparent; color: var(--muted); cursor: pointer;
+}
+.wa-bubble__close:hover { color: var(--ink); }
+.wa-bubble__close { -webkit-appearance: none; appearance: none; background: none !important; min-height: 0 !important; width: 32px !important; }
+.wa-bubble__x { position: relative; display: block; width: 12px; height: 12px; }
+.wa-bubble__x::before, .wa-bubble__x::after { content: ""; position: absolute; left: 50%; top: 50%; width: 14px; height: 1.6px; margin: -0.8px 0 0 -7px; background: currentColor; }
+.wa-bubble__x::before { transform: rotate(45deg); }
+.wa-bubble__x::after { transform: rotate(-45deg); }
+/* While the bubble is out, the button gives one small hop */
+.wa-wrap.has-bubble .wa-float { animation: wa-hop .6s ease .15s 1; }
+@keyframes wa-hop { 0%, 100% { transform: none; } 40% { transform: translateY(-6px); } 70% { transform: translateY(1px); } }
 @media (max-width: 600px) {
-  .wa-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
-  .wa-float__label { display: none; }
+  .wa-wrap { right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); gap: 10px; }
+  .wa-float { width: 52px; height: 52px; }
+  .wa-bubble__text { padding: 9px 4px 9px 12px; }
+  .wa-bubble__text strong { font-size: 14px; }
+  .wa-bubble__text span { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .wa-float, .wa-float__ring, .wa-float__icon { animation: none; }
+  .wa-float, .wa-float__ring, .wa-float__icon, .wa-wrap.has-bubble .wa-float { animation: none; }
+  .wa-bubble, .wa-wrap.has-bubble .wa-bubble { transform: none; transition: opacity .2s ease, visibility 0s; }
   .wa-float__ring { display: none; }
 }
-@media print { .wa-float { display: none; } }
+@media print { .wa-wrap { display: none; } }
 
 /* Project register (home page) */
 .reg { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px; align-items: start; }
@@ -264,8 +296,8 @@ button:disabled { opacity: .7; cursor: wait !important; }
   .phone-menu__secondary { border: 1px solid var(--ink); }
   .phone-menu__email { justify-self: center; padding: 10px; font-size: 15px; }
   .phone-menu__note { margin: auto 0 0; padding-top: 24px; font-size: 14px; color: var(--muted); }
-  .wa-float { transition: opacity .2s ease; }
-  html.menu-open .wa-float { opacity: 0; pointer-events: none; }
+  .wa-wrap { transition: opacity .2s ease; }
+  html.menu-open .wa-wrap { opacity: 0; visibility: hidden; }
 }
 @keyframes menu-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 
@@ -320,7 +352,6 @@ button:disabled { opacity: .7; cursor: wait !important; }
   form button[type="submit"] { width: 100%; min-height: 52px; justify-content: center; }
 
   /* WhatsApp button: smaller, out of the way */
-  .wa-float { right: 14px !important; bottom: calc(14px + env(safe-area-inset-bottom)) !important; width: 52px !important; height: 52px !important; }
   .wa-float__ring { display: none; }
 }
 
