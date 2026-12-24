@@ -200,15 +200,24 @@ export default function HomeContent() {
           <p style={{ margin: "0", maxWidth: "68ch", fontSize: "16px", color: "#4C5A5C" }}>Canasa Technologies is a web development company, founded in 2023, that builds business websites, eCommerce stores and custom software such as CRMs and ERPs (React, Next.js, Angular, Node.js, MongoDB, SQL) for small and mid-sized companies in the United States and the United Kingdom. It also offers monthly website maintenance and integration work. Typical build time is 2 to 6 weeks. Work is done as fixed-scope projects or monthly retainers, with calls during US Eastern and UK business hours. Clients include healthcare, automotive, consumer goods and manufacturing businesses.</p>
         </div>
       </section>
-      <section aria-labelledby="cta-h" style={{ background: "#023B49", color: "#F2F5F4" }}>
-        <div className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "56px" }}>
-          <div style={{ flex: "1 1 420px" }}>
-            <h2 id="cta-h" style={{ fontStretch: "110%", fontFamily: "var(--sans)", margin: "0 0 20px", fontSize: "40px", lineHeight: "1.08", letterSpacing: "-0.02em", fontWeight: "700" }}>Tell us what you need. You'll have a written proposal within 2 working days.</h2>
-            <p style={{ margin: "0 0 32px", color: "#A9C3C7" }}>Or skip the form:</p>
-            <p style={{ margin: "0", fontSize: "22px", fontWeight: "600" }}><a href="mailto:canasatechnologies.com@gmail.com" style={{ color: "#F2F5F4" }}>canasatechnologies.com@gmail.com</a></p>
-            <p style={{ margin: "8px 0 0" }}><a href="https://wa.me/919654907678?text=Hello%20Canasa%20Technologies%2C%20I%20would%20like%20to%20discuss%20a%20website%20project%20for%20my%20business.%20Could%20you%20please%20share%20the%20next%20steps%20and%20a%20suitable%20time%20for%20a%20call%3F%20Thank%20you." style={{ color: "#F2F5F4" }}>Chat with us on WhatsApp</a></p>
+      <section aria-labelledby="cta-h" className="qx">
+        <div className="qx__inner sec-t sec-b">
+          <div className="qx__intro">
+            <h2 id="cta-h">Tell us what you need. You&apos;ll have a written proposal within 2 working days.</h2>
+            <ol className="qx__steps" aria-label="What happens next">
+              <li><span className="qx__n">1</span><div><strong>We reply within one working day</strong><p>A real person reads your message and comes back with any questions.</p></div></li>
+              <li><span className="qx__n">2</span><div><strong>A short call in your time zone</strong><p>30 minutes on video to understand the project, during US or UK hours.</p></div></li>
+              <li><span className="qx__n">3</span><div><strong>Your written proposal</strong><p>Scope, timeline and a fixed price within 2 working days of the call.</p></div></li>
+            </ol>
+            <div className="qx__alt">
+              <p>Prefer to talk now?</p>
+              <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="qx__wa"><WaIcon />Chat with us on WhatsApp</a>
+              <p className="qx__mail">Or email <a href="mailto:canasatechnologies.com@gmail.com">canasatechnologies.com@gmail.com</a></p>
+            </div>
           </div>
-          <EnquiryForm />
+          <div className="qx__panel">
+            <EnquiryForm />
+          </div>
         </div>
       </section>
     </main>
