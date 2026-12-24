@@ -92,7 +92,7 @@ export default function WankelGreenGenie() {
             <p style={{ margin: "0", color: "#2F3E40" }}>Since launch, Green Genie has run more than 300 calculations and brought Wankel more than 85 enquiries from plants that had already seen their own estimated savings before getting in touch.</p>
             <figure style={{ margin: "40px 0 0", padding: "32px 0", borderTop: "1.5px solid #102A30", borderBottom: "1px solid #BCC7C4" }}>
               <blockquote className="quote" style={{ margin: "0", fontSize: "24px", lineHeight: "1.4", fontWeight: "500" }}>{"\u201CWe truly appreciate their commitment, creativity, and seamless collaboration, and would happily recommend them to anyone looking for a reliable website development partner.\u201D"}</blockquote>
-              <figcaption style={{ marginTop: "16px", fontSize: "15px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Sumant</strong>, Business Development Manager, Wankel Energy Systems</figcaption>
+              <figcaption style={{ marginTop: "20px", display: "flex", alignItems: "center", gap: "16px", fontSize: "15px", color: "#2F3E40" }}><img src="/team/sumant-wankel.webp" alt="" width={64} height={64} loading="lazy" style={{ width: "64px", height: "64px", objectFit: "cover", display: "block", flex: "0 0 64px" }} /><span><strong style={{ color: "#102A30" }}>Sumant</strong>, Business Development Manager, Wankel Energy Systems</span></figcaption>
             </figure>
           </div>
         </div>

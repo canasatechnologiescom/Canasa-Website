@@ -153,10 +153,13 @@ export default function HomeContent() {
             <blockquote className="quote" style={{ margin: "0", fontSize: "28px", lineHeight: "1.35", letterSpacing: "-0.01em", fontWeight: "500" }}>“We'd worked with other agencies before. Canasa were the quickest to respond, and they understood our brand straight away. Our WordPress site had a lot of unusual requirements, and they rebuilt the whole thing in about six weeks, from cleaning up the database to every detail on the front end.”</blockquote>
             <figcaption style={{ marginTop: "20px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Mandeep Singh</strong>{", Founder and CEO, VIA INDIGOS. "}<a href="https://www.viaindigos.com">See the site</a></figcaption>
           </figure>
-          <figure className="quote-2" style={{ margin: "8px 0 0", flex: "1 1 100%", borderTop: "1px solid #BCC7C4", paddingTop: "32px" }}>
+          <div className="quote-2" style={{ margin: "8px 0 0", flex: "1 1 100%", borderTop: "1px solid #BCC7C4", paddingTop: "32px", display: "flex", flexWrap: "wrap", gap: "48px", alignItems: "flex-start" }}>
+          <img src="/team/sumant-wankel.webp" alt="Sumant, Business Development Manager at Wankel Energy Systems" width={140} height={140} loading="lazy" style={{ flex: "0 0 140px", width: "140px", height: "140px", objectFit: "cover", display: "block" }} />
+          <figure style={{ margin: "0", flex: "1 1 420px", minWidth: "0" }}>
             <blockquote className="quote" style={{ margin: "0", maxWidth: "860px", fontSize: "22px", lineHeight: "1.45", fontWeight: "500" }}>{"\u201CWe truly appreciate their commitment, creativity, and seamless collaboration, and would happily recommend them to anyone looking for a reliable website development partner.\u201D"}</blockquote>
             <figcaption style={{ marginTop: "16px", color: "#2F3E40" }}><strong style={{ color: "#102A30" }}>Sumant</strong>{", Business Development Manager, Wankel Energy Systems. "}<Link href="/work/wankel-green-genie">Read the case study</Link></figcaption>
           </figure>
+          </div>
         </div>
       </section>
       <section aria-labelledby="faq-h" className="sec-t sec-b" style={{ maxWidth: "1200px", margin: "0 auto", padding: "96px 24px", display: "flex", flexWrap: "wrap", gap: "48px" }}>
