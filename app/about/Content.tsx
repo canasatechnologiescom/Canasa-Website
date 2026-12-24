@@ -112,7 +112,7 @@ const LEADERSHIP: Member[] = [
 const DELIVERY: Member[] = [
   { first: 'Yashika', photo: '/team/yashika.jpg', role: 'Full-Stack Developer', line: 'Builds front ends and back ends: pages, APIs, databases and integrations.' },
   { first: 'Yeshu', last: 'Sehgal', photo: '/team/yeshu-sehgal.jpg', role: 'Technical Executive', line: 'Handles site updates, content changes, testing and day-to-day technical requests.' },
-  { first: 'Raj', last: 'Kashyap', role: 'Technical Executive', line: 'Looks after sites after launch: support requests, fixes, updates and routine maintenance.' },
+  { first: 'Raj', last: 'Kashyap', photo: '/team/raj-kashyap.jpg', role: 'Technical Executive', line: 'Looks after sites after launch: support requests, fixes, updates and routine maintenance.' },
 ];
 
 function TeamCard({ member: m }: { member: Member }) {
