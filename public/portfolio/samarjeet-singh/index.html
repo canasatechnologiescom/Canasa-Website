@@ -45,8 +45,8 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 .dome{position:absolute;z-index:4;left:50%;top:calc(47% + var(--s)*1.13);width:calc(var(--s)*3.46);aspect-ratio:1;translate:-50% 0;border-radius:50%;background:var(--flat);color:var(--ink);box-shadow:0 -8px 30px #0003;will-change:transform}
 .dome::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--flat);opacity:var(--p,0)}
 .now{position:absolute;z-index:5;left:50%;translate:-50% 0;top:calc(47% + var(--s)*1.26);width:calc(var(--s)*1.9);text-align:center;color:var(--ink)}
-.top,.side,.now,.ctl{opacity:var(--f,1)}
-.gone .top,.gone .side,.gone .now,.gone .ctl,.gone #wheel{visibility:hidden}
+.side,.now,.ctl{opacity:var(--f,1)}
+.gone .side,.gone .now,.gone .ctl,.gone #wheel{visibility:hidden}
 .now a{display:inline-block;font-weight:560;font-stretch:108%;font-size:clamp(17px,1.6vw,23px);line-height:1.1;letter-spacing:-.02em;text-decoration:none}
 .now a:hover{text-decoration:underline}
 .now p{font-size:15px;font-weight:450;margin-top:3px}
@@ -72,9 +72,9 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 }
 </style>
 <nav class="pill" id="pill" aria-label="Quick menu"><a href="#top">Top</a><a href="#work">Work</a><a id="pw" href="#contact" target="_blank" rel="noopener">WhatsApp</a></nav>
+<div class="top" id="bar"><p>Portfolio of Samarjeet Singh</p><nav aria-label="Main"><a href="#work">Work</a><a href="#method">Method</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="dl" href="/portfolio/samarjeet-singh/Samarjeet-Singh-CV.pdf" download="Samarjeet-Singh-CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download CV</a></div>
 <div class="stage" id="top">
 <header class="hero">
- <div class="top"><p>Portfolio of Samarjeet Singh</p><nav aria-label="Main"><a href="#work">Work</a><a href="#method">Method</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div>
  <div class="block"></div>
  <h1 class="vh">Samarjeet Singh</h1>
  <canvas id="word" aria-hidden="true"></canvas>
@@ -177,17 +177,16 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 <style>
 .about{padding:clamp(30px,4vw,60px) var(--pad) clamp(64px,9vw,140px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,90px)}
 .about>div>p{margin-top:18px;max-width:32em;font-size:clamp(18px,1.4vw,21px)}
-.cv{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;margin-top:28px;border:1px solid var(--gold);color:var(--gold);font-weight:560;font-size:17px;text-decoration:none}.cv svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.7}.cv:hover{background:var(--gold);color:var(--ink)}
+.end .cvl .cv{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:1px solid var(--gold);color:var(--gold);font-weight:560;font-size:17px;text-decoration:none}.cv svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.7}.cv:hover{background:var(--gold);color:var(--ink)}
 .about dl{border-top:1px solid var(--gold)}
 .about dl>div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:6px 20px;padding:18px 0;border-bottom:1px solid #f6f0e42b}
 .about dt{color:var(--gold)}.about dd+dd{grid-column:2;margin-top:8px}.about dd b{font-weight:600}
 @media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.about{padding-inline:16px;gap:26px}.cv{width:100%;margin-top:22px}.about dl>div{display:block;padding:14px 0}.about dd{margin-top:4px}}
+@media(max-width:700px){.about{padding-inline:16px;gap:26px}.cv{width:100%}.about dl>div{display:block;padding:14px 0}.about dd{margin-top:4px}}
 </style>
 <section class="about" id="about">
  <div><h2>About Samarjeet</h2>
- <p>A 3D and event designer who takes ideas from the first render to the finished space. He has headed a company’s design function and handled production across events.</p>
- <a class="cv" href="/portfolio/samarjeet-singh/Samarjeet-Singh-CV.pdf" download="Samarjeet-Singh-CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Download CV</a></div>
+ <p>A 3D and event designer who takes ideas from the first render to the finished space. He has headed a company’s design function and handled production across events.</p></div>
  <dl>
   <div><dt>Experience</dt><dd><b>Design Head, Jivo Wellness</b>, 2 years</dd><dd><b>Senior Designer, N Consolidated</b>, 3 years. Design and production across multiple events.</dd></div>
   <div><dt>Designer sets</dt><dd>Manish Malhotra, péro, Amit Aggarwal, Rahul Mishra, Kanishk Mehta</dd></div>
@@ -211,7 +210,7 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
 <section class="end" id="contact">
  <h2>Have an event or a store to build?</h2>
  <div id="reach"></div>
- <p class="cvl"><a href="/portfolio/samarjeet-singh/Samarjeet-Singh-CV.pdf" download="Samarjeet-Singh-CV.pdf">Download CV (PDF)</a></p>
+ <p class="cvl"><a class="cv" href="/portfolio/samarjeet-singh/Samarjeet-Singh-CV.pdf" download="Samarjeet-Singh-CV.pdf">Download CV</a></p>
  <footer><span>Samarjeet Singh, 2026</span><a href="https://canasatechnologies.com/">Site by Canasa Technologies</a></footer>
 </section>
 <style>@media(max-width:700px){.end{padding-bottom:92px}.end .go{width:100%;justify-content:center;padding:0 12px;font-size:17px;white-space:nowrap}.end footer{margin-top:64px}}</style>
@@ -231,6 +230,27 @@ button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:poin
  .cv,.end .go{font-size:15px;min-height:50px}.end .go{margin-top:24px}.end .go svg{width:23px}
  .end h2{font-size:26px}.end li span{font-size:13px}.end li a{font-size:16.5px}.end .cvl{font-size:15px}
  .end footer{font-size:13px}.pill{font-size:14px}
+}
+</style>
+
+<style>
+/* Top bar: name, tabs, CV button */
+.top{position:fixed;top:0;left:0;right:0;z-index:30;align-items:center;gap:14px;padding:14px var(--pad);transition:background .25s}
+.top.on{background:var(--black);box-shadow:0 1px 0 #d8b57440}
+.top p{margin-right:auto}
+.top nav{gap:0;margin:0;background:var(--raise);border:1px solid #d8b57466}
+.top nav a{display:flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:0 19px;font-size:15px;transition:background .2s,color .2s}
+.top nav a+a{border-left:1px solid #d8b57433}
+.top nav a:hover{text-decoration:none;background:#3a2d1c}
+.top nav a[aria-current]{background:var(--ivory);color:var(--ink)}
+.top .dl{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;margin:0;padding:0 20px;background:var(--metal);color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}
+.top .dl:hover{background:var(--ivory);text-decoration:none}.dl svg{width:19px;fill:none;stroke:currentColor;stroke-width:1.9}
+@media(min-width:701px){.method{scroll-margin-top:calc(104px - 19svh)}.about{scroll-margin-top:44px}.minis article{scroll-margin-top:100px}}
+@media(max-width:700px){
+ .top{position:absolute;flex-wrap:wrap;gap:10px;padding:12px 16px}
+ .top nav{order:3;width:100%}.top nav a{flex:1;min-height:40px;padding:0 4px;font-size:13.5px}
+ .top .dl{min-height:40px;padding:0 14px;font-size:13.5px;gap:7px}.dl svg{width:17px}
+ .block{top:114px;height:calc(43.5% - 114px)}#word{top:120px;height:calc(43% - 126px)}
 }
 </style>
 
@@ -348,6 +368,12 @@ const merge=()=>{if(still.matches)return;
  const r=dome.offsetWidth/2,cy=dome.offsetTop+r,full=(Math.hypot(w/2,cy)+20)/r,e=p*p*(3-2*p);
  dome.style.transform=`scale(${1+(full-1)*e})`;dome.style.setProperty('--p',Math.min(1,p*1.5));
  hero.style.setProperty('--f',Math.max(0,1-p*2.6));hero.classList.toggle('gone',p>.98);method.classList.toggle('full',p>=1);$('pill').classList.toggle('on',p>=1)};
+const bar=$('bar'),tabs=[...bar.querySelectorAll('nav a')],secs=tabs.map(a=>document.querySelector(a.hash));
+const mark=()=>{bar.classList.toggle('on',scrollY>innerHeight*.2);let cur=-1,best=-1e9;
+ secs.forEach((e,i)=>{const y=e.getBoundingClientRect().top-innerHeight*.4;if(y<=0&&y>best){best=y;cur=i}});
+ if(scrollY+innerHeight>=document.documentElement.scrollHeight-4)cur=3;if(scrollY<innerHeight*.25)cur=-1;
+ tabs.forEach((a,i)=>i===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 let vis=true;const io=new IntersectionObserver(e=>vis=e[0].isIntersecting);io.observe(cv);
 const tick=now=>{const dt=Math.min(.05,(now-last)/1000);last=now;merge();
  if(vis&&grow<1&&!still.matches){if(auto&&!hold&&!down){wait+=dt;if(wait>5){wait=0;to=Math.round(to)+1}}
