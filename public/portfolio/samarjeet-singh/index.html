@@ -345,7 +345,7 @@ wheel.addEventListener('pointerover',()=>hold=true);wheel.addEventListener('poin
 const cv=$('word'),g=cv.getContext('2d'),block=document.querySelector('.block');let rows=[],W,H,R,bl,br;
 const build=()=>{
  R=Math.min(devicePixelRatio||1,2);W=cv.width=cv.clientWidth*R;H=cv.height=cv.clientHeight*R;
- const small=cv.clientWidth<700,words=small?['SAMAR','JEET']:['SAMARJEET'],m=document.createElement('canvas').getContext('2d'),font=s=>`${s}px Name, Futura, "Century Gothic", sans-serif`;
+ const small=cv.clientWidth<700,words=small?['SAMAR','JEET']:['SAMARJEET'],m=document.createElement('canvas').getContext('2d'),font=s=>`${s}px Name, "Bodoni 72", Didot, serif`;
  const bw=block.offsetWidth*R;bl=(W-bw)/2;br=(W+bw)/2;
  rows=words.map(T=>{m.font=font(100);const q=m.measureText(T),l=q.actualBoundingBoxLeft,w=l+q.actualBoundingBoxRight,h=q.actualBoundingBoxAscent+q.actualBoundingBoxDescent;return{T,l,w,h,up:q.actualBoundingBoxAscent,s:W*(small?.8:.9)/w}});
  const fit=Math.min(1,H/(rows.reduce((t,o)=>t+o.h*o.s,0)*(small?1.24:1.42)));let y=0;const gap=small?H*.035:0;
